@@ -1,8 +1,8 @@
-# FINAL DELIVERY ·《鹈鹕骑车6K年》全片有声终版 (`v001`)
+# 终版全片交付说明（`v001`）
 
 - 交付日期：2026-11-28（UTC+8）
-- 状态：**总装与全量自动化验证完成，待人工看片与听感终审**。
-- 技术栈：`Remotion 4.0.538` + `HTML5 Canvas 2D` + `Chromium headless shell` + `Web Audio PCM` + `FFmpeg`（实际生成自 `brief/` 中的 Q1 实战契约与场景设计卡；与事后沉淀的 [`../新版提示词/`](../新版提示词/README.md) 整理版总控提示词在纯函数接口与契约上同源）。
+- 状态：**全片总装与自动化验证完成**。
+- 技术栈：`Remotion 4.0.538` + `HTML5 Canvas 2D` + `Chromium headless shell` + `Web Audio PCM` + `FFmpeg`（实际生成自 `brief/` 中的终版全片实战契约与场景设计卡；与事后沉淀的 [`../新版提示词/`](../新版提示词/README.md) 整理版总控提示词在纯函数接口与契约上同源）。
 
 ## 1. 交付物清单
 
@@ -12,8 +12,8 @@
 | 立体声母带 | [`output/audio/pelican-6000-soundtrack-v001.wav`](output/audio/pelican-6000-soundtrack-v001.wav) | `48,000 Hz` / 2 ch / 24-bit PCM / `177.000 s` / `50,976,044 B` |
 | 21 次过框接触表 | [`output/previews/Q1/all-21-crossings.png`](output/previews/Q1/all-21-crossings.png)（及详图） | 7×3 总览（`1920×729`）与 3×7 详图（`1920×2963`），21 次过框几何误差 `≤ 4.5e-13` |
 | 20 块时代文字拼图 | [`output/previews/Q1/all-20-era-texts.png`](output/previews/Q1/all-20-era-texts.png) | 5×4 全时代 1080p 定格拼图（含 `era-keyframes/` 20 张 1080p 原图） |
-| 可编辑源码 | `src/{beat,world,rig,kit,scenes,audio,main}/**` | 22 个独立 `stage2-art` 场景模块 + Web Audio 合成引擎 + 浏览器有声预览页 |
-| 报告与许可 | [`reports/Q1/qa-v001.md`](reports/Q1/qa-v001.md)、[`reports/Q1/usage.md`](reports/Q1/usage.md)、[`reports/Q1/render-film-v001.json`](reports/Q1/render-film-v001.json)、[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 完整技术/画面/声学证据、第三方与字体清单 |
+| 可编辑源码 | `src/{beat,world,rig,kit,scenes,audio,main}/**` | 22 个独立美术场景模块 + Web Audio 合成引擎 + 浏览器有声预览页 |
+| 报告与许可 | [`reports/Q1/qa-v001.md`](reports/Q1/qa-v001.md)、[`reports/Q1/usage.md`](reports/Q1/usage.md)、[`reports/Q1/render-film-v001.json`](reports/Q1/render-film-v001.json)、[`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 完整技术/画面/声学质检证据、第三方与字体清单 |
 
 ## 2. 从克隆目录复现命令（Node 20+）
 
@@ -41,9 +41,9 @@ npm run render:film
 npm run preview
 ```
 
-## 3. 22 段与音画合入来源
+## 3. 全片模块组成来源
 
-- `Intro`：`20261128-dsh-ali-intro`
-- `S01–S20`：`20261128-assemble-20scenes`（含 `S12` 负取模修复，且 `S14` / `S15` 采用 `20261128-dsh-ali-t1415` 跨框通电联调终版）
-- `Outro`：`20261128-dsh-ali-outro`
-- `src/audio/` 与 `soundtrack-v001.wav`：`20261128-dsh-ali-audio`
+- `Intro`（`0–5s`）：独立片头场景模块 `src/scenes/Intro/`
+- `S01–S20`（`5–165s`）：20 个时代独立场景模块 `src/scenes/S01..S20/`（含 `S12` 负取模修复与 `S14→S15` 跨框通电转场联调）
+- `Outro`（`165–177s`）：独立片尾新闻发布会展墙模块 `src/scenes/Outro/`
+- `src/audio/` 与 `soundtrack-v001.wav`：同源 `48 kHz` 纯代码程序化配乐与实时音频引擎
