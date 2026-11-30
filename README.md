@@ -10,9 +10,10 @@
 |---|---|---|
 | **原版提示词**（上游创意起点） | 见 [`鸣谢/`](./鸣谢/README.md) 与 [`新版提示词与老版本对比表/`](./新版提示词与老版本对比表/README.md) 出处链接 | 上游开源项目 `The-Pelican-Test` 的原始创意设定（约 `2:17`、单场 `6s`、`1000×1000`、`p5.js + p5.brush + Puppeteer`）。 |
 | **终版全片实战派发文档**（实际生成本片源码的工程契约） | [`原代码/brief/`](./原代码/brief/CONTRACT.md) | 制作本片终版成片时**实际使用**的阶段化接口契约与场景设计卡，实际渲染依托 `Remotion 4.0.538 + HTML5 Canvas 2D + Chromium headless shell + FFmpeg`。 |
-| **整理版总控提示词**（沉淀出的通用复现新版）
+| **整理版总控提示词**（沉淀出的通用复现新版）| [`新版提示词/`](./新版提示词/README.md) | 汇总终版全片实战定版规格与避坑经验后**重新系统化整理出的完整总控提示词与执行模板**；面向无特定框架绑定复用，将渲染规格抽象为 `原生 JS/TS（ES Modules）+ HTML5 Canvas 2D + Headless Chromium / Playwright + 同源 48kHz PCM + FFmpeg`，并包含若干相对实战源码的主动调整（如 `scale=1.08` 与 `worldX(0)=561.25`，详见 [`新版提示词/README.md`](./新版提示词/README.md)）。 |
+
 > [!WARNING]
-> **只由SOL和Neon审阅过，尚未经实际测试**）| [`新版提示词/`](./新版提示词/README.md) | 汇总终版全片实战定版规格与避坑经验后**重新系统化整理出的完整总控提示词与执行模板**；面向无特定框架绑定复用，将渲染规格抽象为 `原生 JS/TS（ES Modules）+ HTML5 Canvas 2D + Headless Chromium / Playwright + 同源 48kHz PCM + FFmpeg`，并包含若干相对实战源码的主动调整（如 `scale=1.08` 与 `worldX(0)=561.25`，详见 [`新版提示词/README.md`](./新版提示词/README.md)）。 |
+> **`整理版总控提示词`只由SOL和Neon审阅过，尚未经实际测试**
 
 ## 仓库目录结构
 
