@@ -1,0 +1,207 @@
+{
+  "kind": "q1-era-texts",
+  "at": "2026-11-28T15:58:02.750Z",
+  "sheet": "output/previews/Q1/all-20-era-texts.png",
+  "sections": [
+    {
+      "slot": 1,
+      "id": "S01",
+      "titleZh": "撒哈拉岩画",
+      "eraText": "约公元前4000年 · c. 4000 BCE",
+      "t": 9,
+      "frame": 540,
+      "file": "output/previews/Q1/era-keyframes/S01-t9.000.png",
+      "bytes": 2899861
+    },
+    {
+      "slot": 2,
+      "id": "S02",
+      "titleZh": "埃及壁画",
+      "eraText": "约公元前1300年 · c. 1300 BCE",
+      "t": 17,
+      "frame": 1020,
+      "file": "output/previews/Q1/era-keyframes/S02-t17.000.png",
+      "bytes": 1857290
+    },
+    {
+      "slot": 3,
+      "id": "S03",
+      "titleZh": "汉画像石拓片",
+      "eraText": "约公元100年 · c. 100 CE",
+      "t": 25,
+      "frame": 1500,
+      "file": "output/previews/Q1/era-keyframes/S03-t25.000.png",
+      "bytes": 2189585
+    },
+    {
+      "slot": 4,
+      "id": "S04",
+      "titleZh": "唐代白描",
+      "eraText": "约公元750年 · c. 750 CE",
+      "t": 33,
+      "frame": 1980,
+      "file": "output/previews/Q1/era-keyframes/S04-t33.000.png",
+      "bytes": 2146492
+    },
+    {
+      "slot": 5,
+      "id": "S05",
+      "titleZh": "宋代山水",
+      "eraText": "约公元1000年 · c. 1000 CE",
+      "t": 41,
+      "frame": 2460,
+      "file": "output/previews/Q1/era-keyframes/S05-t41.000.png",
+      "bytes": 2736458
+    },
+    {
+      "slot": 6,
+      "id": "S06",
+      "titleZh": "清明上河图",
+      "eraText": "约 1100 · c. 1100 CE",
+      "t": 49,
+      "frame": 2940,
+      "file": "output/previews/Q1/era-keyframes/S06-t49.000.png",
+      "bytes": 2574173
+    },
+    {
+      "slot": 7,
+      "id": "S07",
+      "titleZh": "玛雅抄本",
+      "eraText": "约 1200 · c. 1200 CE",
+      "t": 57,
+      "frame": 3420,
+      "file": "output/previews/Q1/era-keyframes/S07-t57.000.png",
+      "bytes": 1955001
+    },
+    {
+      "slot": 8,
+      "id": "S08",
+      "titleZh": "莫卧儿细密画",
+      "eraText": "约 1600 · c. 1600 CE",
+      "t": 65,
+      "frame": 3900,
+      "file": "output/previews/Q1/era-keyframes/S08-t65.000.png",
+      "bytes": 1396430
+    },
+    {
+      "slot": 9,
+      "id": "S09",
+      "titleZh": "八大山人写意",
+      "eraText": "约1690年 · c. 1690 CE",
+      "t": 73,
+      "frame": 4380,
+      "file": "output/previews/Q1/era-keyframes/S09-t73.000.png",
+      "bytes": 2110003
+    },
+    {
+      "slot": 10,
+      "id": "S10",
+      "titleZh": "爪哇皮影戏",
+      "eraText": "约1800年 · c. 1800 CE",
+      "t": 81,
+      "frame": 4860,
+      "file": "output/previews/Q1/era-keyframes/S10-t81.000.png",
+      "bytes": 2187251
+    },
+    {
+      "slot": 11,
+      "id": "S11",
+      "titleZh": "浮世绘",
+      "eraText": "约1830年 · c. 1830s",
+      "t": 89,
+      "frame": 5340,
+      "file": "output/previews/Q1/era-keyframes/S11-t89.000.png",
+      "bytes": 1804734
+    },
+    {
+      "slot": 12,
+      "id": "S12",
+      "titleZh": "星月夜",
+      "eraText": "1889年 · 1889",
+      "t": 97,
+      "frame": 5820,
+      "file": "output/previews/Q1/era-keyframes/S12-t97.000.png",
+      "bytes": 2743321
+    },
+    {
+      "slot": 13,
+      "id": "S13",
+      "titleZh": "呐喊",
+      "eraText": "1893年 · 1893",
+      "t": 105,
+      "frame": 6300,
+      "file": "output/previews/Q1/era-keyframes/S13-t105.000.png",
+      "bytes": 2615059
+    },
+    {
+      "slot": 14,
+      "id": "S14",
+      "titleZh": "诺斯费拉图",
+      "eraText": "约1922年 · 1922",
+      "t": 113,
+      "frame": 6780,
+      "file": "output/previews/Q1/era-keyframes/S14-t113.000.png",
+      "bytes": 2121435
+    },
+    {
+      "slot": 15,
+      "id": "S15",
+      "titleZh": "示波器矢量图",
+      "eraText": "1950年代 · 1950s",
+      "t": 121,
+      "frame": 7260,
+      "file": "output/previews/Q1/era-keyframes/S15-t121.000.png",
+      "bytes": 1891378
+    },
+    {
+      "slot": 16,
+      "id": "S16",
+      "titleZh": "8-bit像素游戏",
+      "eraText": "1980年代 · 1980s",
+      "t": 129,
+      "frame": 7740,
+      "file": "output/previews/Q1/era-keyframes/S16-t129.000.png",
+      "bytes": 495648
+    },
+    {
+      "slot": 17,
+      "id": "S17",
+      "titleZh": "早期聊天窗口",
+      "eraText": "2000年代 · 2000s",
+      "t": 137,
+      "frame": 8220,
+      "file": "output/previews/Q1/era-keyframes/S17-t137.000.png",
+      "bytes": 560536
+    },
+    {
+      "slot": 18,
+      "id": "S18",
+      "titleZh": "蒸汽波",
+      "eraText": "2010年代 · 2010s",
+      "t": 145,
+      "frame": 8700,
+      "file": "output/previews/Q1/era-keyframes/S18-t145.000.png",
+      "bytes": 1645006
+    },
+    {
+      "slot": 19,
+      "id": "S19",
+      "titleZh": "竖屏短视频",
+      "eraText": "2020年代 · 2020s",
+      "t": 153,
+      "frame": 9180,
+      "file": "output/previews/Q1/era-keyframes/S19-t153.000.png",
+      "bytes": 2327332
+    },
+    {
+      "slot": 20,
+      "id": "S20",
+      "titleZh": "代码美学",
+      "eraText": "2020年代 · 2020s",
+      "t": 161,
+      "frame": 9660,
+      "file": "output/previews/Q1/era-keyframes/S20-t161.000.png",
+      "bytes": 1463428
+    }
+  ]
+}

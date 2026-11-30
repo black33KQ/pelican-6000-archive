@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>《鹈鹕测试》· 177 s 全片实时有声预览 / Real-time AV preview</title>
+<style>
+  :root {
+    --bg: #08090b;
+    --panel: #101216;
+    --panel2: #15181d;
+    --line: #23262d;
+    --gold: #c9a227;
+    --bright: #ffd166;
+    --text: #e6e0d2;
+    --dim: #8e8778;
+    --faint: #5b574f;
+    --mono: Consolas, "Cascadia Mono", monospace;
+    --cjk: "Microsoft YaHei", "Noto Sans SC", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: radial-gradient(1200px 600px at 50% -10%, #14161b 0%, var(--bg) 60%);
+    color: var(--text);
+    font: 13px/1.5 var(--cjk);
+    -webkit-font-smoothing: antialiased;
+  }
+  .app { display: flex; flex-direction: column; height: 100vh; }
+  header.bar {
+    display: flex; align-items: baseline; gap: 16px; flex-wrap: wrap;
+    padding: 10px 16px; border-bottom: 1px solid var(--line);
+    background: linear-gradient(180deg, #0c0e11, #0a0b0d);
+  }
+  header.bar .brand { font-weight: 700; letter-spacing: .3px; }
+  header.bar .brand .tag {
+    margin-left: 8px; padding: 2px 7px; border: 1px solid rgba(201,162,39,.5);
+    border-radius: 3px; color: var(--gold); font: 600 11px var(--mono); letter-spacing: .8px;
+  }
+  header.bar .spec { color: var(--dim); font: 12px var(--mono); }
+  header.bar .status { margin-left: auto; font: 12px var(--mono); color: var(--dim); }
+  header.bar .status b { color: var(--bright); font-weight: 700; }
+  .main { display: flex; gap: 14px; padding: 14px 16px 18px; flex: 1; min-height: 0; }
+  .stageWrap { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+  .stage {
+    position: relative; background: #000; border: 1px solid var(--line); border-radius: 6px;
+    overflow: hidden; box-shadow: 0 18px 50px rgba(0,0,0,.55);
+  }
+  .stage canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  .transport { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  button, select, input[type=range] { font-family: var(--mono); }
+  .btn {
+    background: var(--panel2); color: var(--text); border: 1px solid var(--line);
+    border-radius: 4px; padding: 7px 12px; cursor: pointer; font-size: 12px; letter-spacing: .4px;
+  }
+  .btn:hover { border-color: #3a3f48; }
+  .btn.primary { background: linear-gradient(180deg, #2a2413, #1c1810); color: var(--bright); border-color: rgba(201,162,39,.55); min-width: 108px; font-weight: 700; }
+  #scrub { flex: 1 1 320px; min-width: 220px; accent-color: var(--gold); height: 26px; }
+  .timecode { font: 700 13px var(--mono); color: var(--bright); white-space: nowrap; }
+  .timecode span { color: var(--bright); }
+  .timecode .total { color: var(--dim); font-weight: 400; }
+  .speed { display: flex; align-items: center; gap: 6px; color: var(--dim); font-family: var(--mono); font-size: 12px; }
+  select { background: var(--panel2); color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 5px 6px; }
+  .crossings { display: grid; grid-template-columns: repeat(21, minmax(0, 1fr)); gap: 3px; }
+  .crossings button {
+    padding: 5px 0 4px; font: 600 10px var(--mono); letter-spacing: .2px;
+    background: var(--panel); color: var(--dim); border: 1px solid var(--line); border-radius: 3px; cursor: pointer;
+  }
+  .crossings button:hover { color: var(--text); border-color: #3a3f48; }
+  .crossings button.active { color: #14100a; background: var(--gold); border-color: var(--gold); font-weight: 700; }
+  .side { width: 360px; flex: 0 0 360px; display: flex; flex-direction: column; gap: 10px; overflow: auto; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; }
+  .panel h2 { margin: 0 0 8px; font: 700 11px var(--mono); letter-spacing: 1.4px; color: var(--gold); text-transform: uppercase; }
+  dl.readouts { display: grid; grid-template-columns: 96px 1fr; gap: 3px 8px; margin: 0; font: 12px var(--mono); }
+  dl.readouts dt { color: var(--dim); }
+  dl.readouts dd { margin: 0; color: var(--text); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  dl.readouts dd.hot { color: var(--bright); }
+  .toggle { display: flex; align-items: center; gap: 8px; padding: 3px 0; color: var(--text); font-size: 12px; cursor: pointer; }
+  .toggle input { accent-color: var(--gold); }
+  .toggle small { color: var(--faint); font-family: var(--mono); }
+  ol.sections { list-style: none; margin: 0; padding: 0; max-height: 232px; overflow: auto; font: 12px var(--mono); }
+  ol.sections li { display: grid; grid-template-columns: 30px 1fr auto; gap: 6px; padding: 2px 4px; border-radius: 3px; cursor: pointer; color: var(--dim); }
+  ol.sections li:hover { background: #171a1f; color: var(--text); }
+  ol.sections li.active { background: rgba(201,162,39,.14); color: var(--bright); }
+  ol.sections li .zh { font-family: var(--cjk); }
+  table.visible { width: 100%; border-collapse: collapse; font: 11px var(--mono); }
+  table.visible th { text-align: left; color: var(--faint); font-weight: 600; padding: 2px 4px; border-bottom: 1px solid var(--line); }
+  table.visible td { padding: 2px 4px; color: var(--text); border-bottom: 1px solid #14161a; white-space: nowrap; }
+  table.visible tr.odd td { color: var(--gold); }
+  .hint { color: var(--faint); font: 11px var(--mono); margin-top: 6px; }
+  #fileBanner {
+    display: none; margin: 0 16px; padding: 10px 12px; border: 1px solid rgba(201,162,39,.6);
+    border-radius: 6px; background: #1c1810; color: #ffe9a8; font-size: 13px;
+  }
+  #fileBanner code { color: var(--bright); }
+  @media (max-width: 1280px) {
+    .main { flex-direction: column; }
+    .side { width: auto; flex: 0 0 auto; }
+    .crossings { grid-template-columns: repeat(11, minmax(0, 1fr)); }
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="bar">
+    <div class="brand">《鹈鹕测试》· 177 s 全片实时有声预览<span class="tag">FULL FILM · 22 SECTIONS + LIVE AUDIO</span></div>
+    <div class="spec">1920×1080 · 60 fps · 10620 frames · 22 sections · 21 seams</div>
+    <div class="status">active <b id="stSection">intro</b> · t <b id="stT">0.000</b> s · <b id="stBar">弱起</b></div>
+  </header>
+
+  <div id="fileBanner">
+    直接双击打开时浏览器会阻止 ES module（file://）。请用本地静态服务：<br>
+    <code>D:/Tools/NODE-JS/node.exe scripts/serve-preview.mjs</code> 然后打开
+    <code>http://127.0.0.1:8791/src/main/index.html</code>
+  </div>
+
+  <main class="main">
+    <section class="stageWrap">
+      <div class="stage"><canvas id="screen" width="1920" height="1080"></canvas></div>
+
+      <div class="transport">
+        <button id="play" class="btn primary">▶ 播放</button>
+        <input id="scrub" type="range" min="0" max="177" step="0.0166666667" value="0" />
+        <div class="timecode"><span id="tNow">0.000</span> / <span class="total">177.000</span> s</div>
+        <button id="prevCross" class="btn" title="上一道缝（[）">◀ SEAM</button>
+        <button id="nextCross" class="btn" title="下一道缝（]）">SEAM ▶</button>
+        <div class="speed">
+          <label>速度</label>
+          <select id="rate">
+            <option value="1">1.00×</option>
+            <option value="0.5">0.50×</option>
+            <option value="0.25">0.25×</option>
+            <option value="0.1">0.10×</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="crossings" id="crossings" aria-label="21 次过框快捷跳转"></div>
+      <div class="hint">空格 播放/暂停 · ←/→ 单帧 · Shift+←/→ 1 秒 · [ / ] 过框 · Home/End 首尾 · 拖动滑块任意 t</div>
+    </section>
+
+    <aside class="side">
+      <div class="panel">
+        <h2>时间轴 · 实时读数</h2>
+        <dl class="readouts">
+          <dt>t / frame</dt><dd id="rT">0.000 s · f0</dd>
+          <dt>小节 / 拍</dt><dd id="rBar">bar 0 · beat 3.0</dd>
+          <dt>activeSection</dt><dd id="rSection" class="hot">intro</dd>
+          <dt>localT</dt><dd id="rLocalT">0.000 s</dd>
+          <dt>localBar</dt><dd id="rLocalBar">0</dd>
+          <dt>过框计数</dt><dd id="rCross">0 / 21</dd>
+          <dt>下一道缝</dt><dd id="rNext">→ 5.000 s</dd>
+          <dt>worldX</dt><dd id="rWorldX">300.0</dd>
+          <dt>速度 / 相位</dt><dd id="rSpeed">0.000× · pedal 0.000</dd>
+          <dt>镜头</dt><dd id="rCam">camX 300.0 · zoom 1.000</dd>
+          <dt>版块</dt><dd id="rScene">Intro 序章 · 图一</dd>
+          <dt>状态</dt><dd id="rState">paused</dd>
+        </dl>
+      </div>
+
+      <div class="panel">
+        <h2>图层 / 诊断开关</h2>
+        <label class="toggle"><input type="checkbox" id="tgHud" checked /> 画面内诊断 HUD <small>renderStage hudRenderer</small></label>
+        <label class="toggle"><input type="checkbox" id="tgSeam" checked /> 过框缝位参考线 <small>preview overlay</small></label>
+        <label class="toggle"><input type="checkbox" id="tgBeat" /> 强拍闪烁 <small>downbeatPulse</small></label>
+        <label class="toggle"><input type="checkbox" id="tgProbe" /> overrides 探针 <small>S03 变速 · S07 量化 · S11 地线 · S15 镜头</small></label>
+        <label class="toggle"><input type="checkbox" id="tgLoop" checked /> 循环播放 <small>0 → 177</small></label>
+        <label class="toggle"><input type="checkbox" id="tgAudio" checked /> 实时配乐与音效 <small id="audioBadge">Web Audio 待激活</small></label>
+        <label class="toggle">音量 <input id="vol" type="range" min="0" max="1" step="0.05" value="0.85" style="margin-left:auto;width:140px;accent-color:var(--gold)" /></label>
+      </div>
+
+      <div class="panel">
+        <h2>22 个版块 · 点击跳转</h2>
+        <ol class="sections" id="sections"></ol>
+      </div>
+
+      <div class="panel">
+        <h2>当前可见画幅 · overrides 实测</h2>
+        <table class="visible">
+          <thead><tr><th>slot</th><th>id</th><th>localX</th><th>groundY</th><th>slope</th><th>quantT</th><th>camW</th></tr></thead>
+          <tbody id="visibleBody"><tr><td colspan="7">—</td></tr></tbody>
+        </table>
+        <div class="hint">接缝区 groundY 恒 840、slope 恒 0；中段允许起伏（拱桥/山坡），camW 为镜头覆盖权重（缝区为 0）。</div>
+      </div>
+    </aside>
+  </main>
+</div>
+
+<script>
+  // Runs even on file:// where module scripts are blocked: explain how to serve.
+  if (location.protocol === 'file:') {
+    document.getElementById('fileBanner').style.display = 'block';
+  }
+</script>
+<script type="module" src="./preview.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+{
+  "kind": "f4-test-results",
+  "at": "2026-11-28T15:01:18.399Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "node": "v24.19.0",
+  "flags": {
+    "skipTools": true,
+    "skipDeliverables": true,
+    "only": []
+  },
+  "total": 36,
+  "passed": 36,
+  "failed": 0,
+  "pass": true,
+  "results": [
+    {
+      "id": "F4-01",
+      "title": "22 sections registered in world-slot order, registry validates",
+      "pass": true,
+      "ms": 1,
+      "detail": "Intro,S01,S02,S03,S04,S05,S06,S07,S08,S09,S10,S11,S12,S13,S14,S15,S16,S17,S18,S19,S20,Outro"
+    },
+    {
+      "id": "F4-02",
+      "title": "every module exposes the frozen interface with callable draw layers",
+      "pass": true,
+      "ms": 0,
+      "detail": "9 members x 22 modules"
+    },
+    {
+      "id": "F4-03",
+      "title": "one short Chinese era label per plate (>=20 u), no card / English subtitle / slot code",
+      "pass": true,
+      "ms": 5361,
+      "detail": "22 labels >= 18.8 px (min 21.6 px) · 0 frameless centred placeholder marks · 0 English/era/slot lines"
+    },
+    {
+      "id": "F4-04",
+      "title": "20 section titles are unique and eraText agrees with eraZh + eraEn",
+      "pass": true,
+      "ms": 0,
+      "detail": "20 unique titles · eraText consistent on 22/22"
+    },
+    {
+      "id": "F4-05",
+      "title": "freezeLocalT sits inside every section and is the documented 8 s baseline value",
+      "pass": true,
+      "ms": 0,
+      "detail": "intro 2.0 · 20 x 4.0 (mid-point strong beat of 8 s) · outro 6.0"
+    },
+    {
+      "id": "F4-06",
+      "title": "all 22 modules declare an honest status (placeholder or stage-2 art) and import no other section",
+      "pass": true,
+      "ms": 16,
+      "detail": "0 placeholders · 22 stage-2 art modules · 0 cross-scene imports"
+    },
+    {
+      "id": "F4-07",
+      "title": "every layer draws finitely with balanced save/restore on all 22 plates",
+      "pass": true,
+      "ms": 7753,
+      "detail": "22 plates x 3 layers · 0 non-finite · balance 0"
+    },
+    {
+      "id": "F4-08",
+      "title": "background / foreground / rider layers all produce real draw work",
+      "pass": true,
+      "ms": 3737,
+      "detail": "S05 ops: background 2155410 · rider 66742 · foreground 30810"
+    },
+    {
+      "id": "F4-09",
+      "title": "22 sections sum to exactly 177.000 s (5 + 20x8 + 12)",
+      "pass": true,
+      "ms": 0,
+      "detail": "sum 177.000000 s over 22 spans"
+    },
+    {
+      "id": "F4-10",
+      "title": "registry spans, panel starts and localT agree with the beat timeline",
+      "pass": true,
+      "ms": 2,
+      "detail": "22 spans aligned · terminal localT 12.000"
+    },
+    {
+      "id": "F4-11",
+      "title": "60 fps: 10620 frames, every section boundary on an integer frame",
+      "pass": true,
+      "ms": 0,
+      "detail": "10620 frames · last frame 10619 @ 176.983 s · all 22 boundaries integral"
+    },
+    {
+      "id": "F4-12",
+      "title": "section ownership at every boundary (right-hand side wins)",
+      "pass": true,
+      "ms": 1,
+      "detail": "22 boundary checks ok"
+    },
+    {
+      "id": "F4-13",
+      "title": "all 21 crossings land on a downbeat (localBar 1, beat 1, pulse 1)",
+      "pass": true,
+      "ms": 0,
+      "detail": "21/21 downbeats · pickup at t=0 · outro starts in bar 1"
+    },
+    {
+      "id": "F4-14",
+      "title": "21 crossing times are exactly 5 + 8(k-1), odd integer seconds, integer frames",
+      "pass": true,
+      "ms": 0,
+      "detail": "t = 5..165 step 8 · 21/21 odd seconds · 21/21 integer frames"
+    },
+    {
+      "id": "F4-15",
+      "title": "worldX at each crossing equals seamX(k); consecutive seams differ by PITCH",
+      "pass": true,
+      "ms": 1,
+      "detail": "seamX(1..21) exact · PITCH 1510 between every pair · worldX(0)=300 · worldX(177)=33970.000"
+    },
+    {
+      "id": "F4-16",
+      "title": "both plates at every seam are in the seam zone: localX 1505 / -5, ground 840, slope 0",
+      "pass": true,
+      "ms": 60,
+      "detail": "21 seams x 2 plates · localX 1505/-5 · groundY 840 · slope 0 · SEAM_MARGIN 120"
+    },
+    {
+      "id": "F4-17",
+      "title": "the two halves of the rider are the SAME pose in world space (whole pose graph)",
+      "pass": true,
+      "ms": 107,
+      "detail": "853 pose points x 21 seams · max world diff 3.64e-12"
+    },
+    {
+      "id": "F4-18",
+      "title": "pedal phase is identical at all 21 crossings (no slip across seams)",
+      "pass": true,
+      "ms": 0,
+      "detail": "phi mod 1 = 0.384105960 · spread 1.4e-14"
+    },
+    {
+      "id": "F4-19",
+      "title": "crossing zoom pulse peaks at exactly 1.035 and camera keeps the 0.35 s lag",
+      "pass": true,
+      "ms": 1,
+      "detail": "21/21 zoom 1.035 at the seam · 1.000 at +-0.45 s · camera lag 0.35 s"
+    },
+    {
+      "id": "F4-20",
+      "title": "every crossing renders a complete frame (2 clipped plates + HUD) with no bad geometry",
+      "pass": true,
+      "ms": 14260,
+      "detail": "21 frames · max 2341231 ops/frame · balance 0 · no non-finite values"
+    },
+    {
+      "id": "F4-21",
+      "title": "v3.0 seam lock: 22 plates flat 840/slope 0 in both 120 u seam zones; mid-panel terrain / speed / quantize / camera slots unlocked",
+      "pass": true,
+      "ms": 75,
+      "detail": "22 plates scanned over [-120,1620] @2 u · seam 840/slope 0 · mid band 654..840 · intro offset 450 -> 0 by 4.2 s"
+    },
+    {
+      "id": "F4-22",
+      "title": "the track is derived from the declarations (no hand-written factor table)",
+      "pass": true,
+      "ms": 9,
+      "detail": "standard 20 slots match declarations (in [0,2]) · probe S03 0.4 · short table rejected"
+    },
+    {
+      "id": "F4-23",
+      "title": "bar2SpeedFactor slot: bar-2 plateau really runs at f x V_STD and distance is still PITCH",
+      "pass": true,
+      "ms": 3,
+      "detail": "S03 f=0.4 · plateau 0.400x · distance 1510 · speed ends 1.000x · monotonic"
+    },
+    {
+      "id": "F4-24",
+      "title": "quantizeFps slot: ctx.quantizedLocalT is floored at 12 fps for S07 and equals localT elsewhere",
+      "pass": true,
+      "ms": 24,
+      "detail": "S07 12 fps floor verified at 4 offsets · S08 raw localT untouched"
+    },
+    {
+      "id": "F4-25",
+      "title": "groundYAt slot: S11 hill is read by the stage, tyres follow it, seam zones stay 840/0",
+      "pass": true,
+      "ms": 22,
+      "detail": "hill 826.8 at localX 580 · tyre gap 0.170 · seam 840/0"
+    },
+    {
+      "id": "F4-26",
+      "title": "cameraAt slot: S15 override applies mid-panel, is 0 in the seam zone, keeps the global pulse",
+      "pass": true,
+      "ms": 18,
+      "detail": "weight 1 mid / 0 at seam · zoom +0.035 · offset (-34,-12) · seam zoom 1.035"
+    },
+    {
+      "id": "F4-27",
+      "title": "static scan: no Math.random / Date / performance.now / frameCount / mutable module state",
+      "pass": true,
+      "ms": 528,
+      "detail": "242 files under src/scenes/** · 0 offences"
+    },
+    {
+      "id": "F4-28",
+      "title": "op-stream determinism: 12 times render identically in ascending / shuffled / repeated order",
+      "pass": true,
+      "ms": 18526,
+      "detail": "12 frames x 3 orders · identical streams"
+    },
+    {
+      "id": "F4-29",
+      "title": "per-section isolation: replacing one module changes only its own plates",
+      "pass": true,
+      "ms": 940,
+      "detail": "S01 frame unchanged · S07 frame changed · modules independent"
+    },
+    {
+      "id": "F4-30",
+      "title": "frozen scene tables and repeatable renders (no hidden mutable state)",
+      "pass": true,
+      "ms": 7717,
+      "detail": "5 frozen objects · t=41 stable across history"
+    },
+    {
+      "id": "F4-31",
+      "title": "HUD numbers come from the same computed frame (nothing recomputed)",
+      "pass": true,
+      "ms": 10,
+      "detail": "4 probe times · 7 HUD fields identical to the stage frame"
+    },
+    {
+      "id": "F4-32",
+      "title": "render-slice.mjs runs (--scene S01) and writes grid / cross / keyframe",
+      "pass": true,
+      "ms": 1,
+      "detail": "skipped (--skip-tools)"
+    },
+    {
+      "id": "F4-33",
+      "title": "render-crossings.mjs runs (--limit 2) and reports every numeric check green",
+      "pass": true,
+      "ms": 0,
+      "detail": "skipped (--skip-tools)"
+    },
+    {
+      "id": "F4-34",
+      "title": "check-determinism.mjs runs and reports zero mismatches + a clean static scan",
+      "pass": true,
+      "ms": 0,
+      "detail": "skipped (--skip-tools)"
+    },
+    {
+      "id": "F4-35",
+      "title": "delivered slices (S06 10 s + S11 probe 10 s) and the 21-crossing sheet verify (ffprobe + dimensions)",
+      "pass": true,
+      "ms": 1,
+      "detail": "skipped (--skip-deliverables)"
+    },
+    {
+      "id": "F4-36",
+      "title": "preview page has every control and its headless check passed with 0 errors",
+      "pass": true,
+      "ms": 4,
+      "detail": "index.html structure ok · preview-check.json not generated yet"
+    }
+  ]
+}

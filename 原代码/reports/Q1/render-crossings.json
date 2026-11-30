@@ -1,0 +1,761 @@
+{
+  "kind": "f4-render-crossings",
+  "at": "2026-11-28T15:03:03.870Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "node": "v24.19.0",
+  "film": {
+    "id": "F4-Film-177s",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "durationInFrames": 10620,
+    "durationSeconds": 177,
+    "sections": 22,
+    "crossings": 21
+  },
+  "profile": "standard",
+  "showHud": false,
+  "constants": {
+    "PITCH": 1510,
+    "GUTTER": 10,
+    "PANEL_WIDTH": 1500,
+    "GROUND_Y": 840,
+    "SEAM_MARGIN": 120,
+    "TOTAL_DURATION": 177
+  },
+  "crossings": [
+    {
+      "index": 1,
+      "t": 5,
+      "frame": 300,
+      "from": "Intro",
+      "to": "S01",
+      "fromTitle": "鹈鹕骑行图",
+      "toTitle": "撒哈拉岩画",
+      "still": "output/previews/Q1/crossings/seam-01-t5.000.png",
+      "bytes": 3015280,
+      "seamScreenX": 1025.53,
+      "cameraX": 1437.6113,
+      "zoom": 1.035,
+      "worldX": 1505,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 171.71,
+      "stdevLuma": 70.42,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 2,
+      "t": 13,
+      "frame": 780,
+      "from": "S01",
+      "to": "S02",
+      "fromTitle": "撒哈拉岩画",
+      "toTitle": "埃及壁画",
+      "still": "output/previews/Q1/crossings/seam-02-t13.000.png",
+      "bytes": 2383170,
+      "seamScreenX": 1029.09,
+      "cameraX": 2943.9554,
+      "zoom": 1.035,
+      "worldX": 3015,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 4.55e-13,
+      "meanLuma": 151.29,
+      "stdevLuma": 67.58,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 3,
+      "t": 21,
+      "frame": 1260,
+      "from": "S02",
+      "to": "S03",
+      "fromTitle": "埃及壁画",
+      "toTitle": "汉画像石拓片",
+      "still": "output/previews/Q1/crossings/seam-03-t21.000.png",
+      "bytes": 1940285,
+      "seamScreenX": 1031.51,
+      "cameraX": 4451.4644,
+      "zoom": 1.035,
+      "worldX": 4525,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 120.48,
+      "stdevLuma": 94.37,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 4,
+      "t": 29,
+      "frame": 1740,
+      "from": "S03",
+      "to": "S04",
+      "fromTitle": "汉画像石拓片",
+      "toTitle": "唐代白描",
+      "still": "output/previews/Q1/crossings/seam-04-t29.000.png",
+      "bytes": 2323800,
+      "seamScreenX": 1030.3,
+      "cameraX": 5962.7099,
+      "zoom": 1.035,
+      "worldX": 6035,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 130.54,
+      "stdevLuma": 102.14,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 5,
+      "t": 37,
+      "frame": 2220,
+      "from": "S04",
+      "to": "S05",
+      "fromTitle": "唐代白描",
+      "toTitle": "宋代山水",
+      "still": "output/previews/Q1/crossings/seam-05-t37.000.png",
+      "bytes": 2583513,
+      "seamScreenX": 1019.4,
+      "cameraX": 7483.9196,
+      "zoom": 1.035,
+      "worldX": 7545,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 191.68,
+      "stdevLuma": 72.81,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 6,
+      "t": 45,
+      "frame": 2700,
+      "from": "S05",
+      "to": "S06",
+      "fromTitle": "宋代山水",
+      "toTitle": "清明上河图",
+      "still": "output/previews/Q1/crossings/seam-06-t45.000.png",
+      "bytes": 2849974,
+      "seamScreenX": 1030.3,
+      "cameraX": 8982.7099,
+      "zoom": 1.035,
+      "worldX": 9055,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 175.65,
+      "stdevLuma": 67.64,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 7,
+      "t": 53,
+      "frame": 3180,
+      "from": "S06",
+      "to": "S07",
+      "fromTitle": "清明上河图",
+      "toTitle": "玛雅抄本",
+      "still": "output/previews/Q1/crossings/seam-07-t53.000.png",
+      "bytes": 2332693,
+      "seamScreenX": 1030.3,
+      "cameraX": 10492.7099,
+      "zoom": 1.035,
+      "worldX": 10565,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 186.74,
+      "stdevLuma": 68.05,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 8,
+      "t": 61,
+      "frame": 3660,
+      "from": "S07",
+      "to": "S08",
+      "fromTitle": "玛雅抄本",
+      "toTitle": "莫卧儿细密画",
+      "still": "output/previews/Q1/crossings/seam-08-t61.000.png",
+      "bytes": 1580224,
+      "seamScreenX": 1030.3,
+      "cameraX": 12002.7099,
+      "zoom": 1.035,
+      "worldX": 12075,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 175.59,
+      "stdevLuma": 82.49,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 9,
+      "t": 69,
+      "frame": 4140,
+      "from": "S08",
+      "to": "S09",
+      "fromTitle": "莫卧儿细密画",
+      "toTitle": "八大山人写意",
+      "still": "output/previews/Q1/crossings/seam-09-t69.000.png",
+      "bytes": 1799253,
+      "seamScreenX": 1030.3,
+      "cameraX": 13512.7099,
+      "zoom": 1.035,
+      "worldX": 13585,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 174.97,
+      "stdevLuma": 90.71,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 10,
+      "t": 77,
+      "frame": 4620,
+      "from": "S09",
+      "to": "S10",
+      "fromTitle": "八大山人写意",
+      "toTitle": "爪哇皮影戏",
+      "still": "output/previews/Q1/crossings/seam-10-t77.000.png",
+      "bytes": 2279163,
+      "seamScreenX": 1031.51,
+      "cameraX": 15021.4644,
+      "zoom": 1.035,
+      "worldX": 15095,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 174.78,
+      "stdevLuma": 91.94,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 11,
+      "t": 85,
+      "frame": 5100,
+      "from": "S10",
+      "to": "S11",
+      "fromTitle": "爪哇皮影戏",
+      "toTitle": "浮世绘",
+      "still": "output/previews/Q1/crossings/seam-11-t85.000.png",
+      "bytes": 1927231,
+      "seamScreenX": 1030.3,
+      "cameraX": 16532.7099,
+      "zoom": 1.035,
+      "worldX": 16605,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 126.06,
+      "stdevLuma": 87.08,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 12,
+      "t": 93,
+      "frame": 5580,
+      "from": "S11",
+      "to": "S12",
+      "fromTitle": "浮世绘",
+      "toTitle": "星月夜",
+      "still": "output/previews/Q1/crossings/seam-12-t93.000.png",
+      "bytes": 2184346,
+      "seamScreenX": 1030.3,
+      "cameraX": 18042.7099,
+      "zoom": 1.035,
+      "worldX": 18115,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 90.02,
+      "stdevLuma": 62.67,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 13,
+      "t": 101,
+      "frame": 6060,
+      "from": "S12",
+      "to": "S13",
+      "fromTitle": "星月夜",
+      "toTitle": "呐喊",
+      "still": "output/previews/Q1/crossings/seam-13-t101.000.png",
+      "bytes": 2745354,
+      "seamScreenX": 1029.09,
+      "cameraX": 19553.9554,
+      "zoom": 1.035,
+      "worldX": 19625,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 81.85,
+      "stdevLuma": 63.79,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 14,
+      "t": 109,
+      "frame": 6540,
+      "from": "S13",
+      "to": "S14",
+      "fromTitle": "呐喊",
+      "toTitle": "诺斯费拉图",
+      "still": "output/previews/Q1/crossings/seam-14-t109.000.png",
+      "bytes": 2261692,
+      "seamScreenX": 1030.3,
+      "cameraX": 21062.7099,
+      "zoom": 1.035,
+      "worldX": 21135,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 70.65,
+      "stdevLuma": 66.9,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 15,
+      "t": 117,
+      "frame": 7020,
+      "from": "S14",
+      "to": "S15",
+      "fromTitle": "诺斯费拉图",
+      "toTitle": "示波器矢量图",
+      "still": "output/previews/Q1/crossings/seam-15-t117.000.png",
+      "bytes": 2076254,
+      "seamScreenX": 1029.09,
+      "cameraX": 22573.9554,
+      "zoom": 1.035,
+      "worldX": 22645,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 30.12,
+      "stdevLuma": 35.25,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 16,
+      "t": 125,
+      "frame": 7500,
+      "from": "S15",
+      "to": "S16",
+      "fromTitle": "示波器矢量图",
+      "toTitle": "8-bit像素游戏",
+      "still": "output/previews/Q1/crossings/seam-16-t125.000.png",
+      "bytes": 1068409,
+      "seamScreenX": 1029.09,
+      "cameraX": 24083.9554,
+      "zoom": 1.035,
+      "worldX": 24155,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 45.51,
+      "stdevLuma": 60.96,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 17,
+      "t": 133,
+      "frame": 7980,
+      "from": "S16",
+      "to": "S17",
+      "fromTitle": "8-bit像素游戏",
+      "toTitle": "早期聊天窗口",
+      "still": "output/previews/Q1/crossings/seam-17-t133.000.png",
+      "bytes": 316288,
+      "seamScreenX": 1029.09,
+      "cameraX": 25593.9554,
+      "zoom": 1.035,
+      "worldX": 25665,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 101.79,
+      "stdevLuma": 86.5,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 18,
+      "t": 141,
+      "frame": 8460,
+      "from": "S17",
+      "to": "S18",
+      "fromTitle": "早期聊天窗口",
+      "toTitle": "蒸汽波",
+      "still": "output/previews/Q1/crossings/seam-18-t141.000.png",
+      "bytes": 1010185,
+      "seamScreenX": 1027.88,
+      "cameraX": 27105.2009,
+      "zoom": 1.035,
+      "worldX": 27175,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 109.69,
+      "stdevLuma": 94.09,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 19,
+      "t": 149,
+      "frame": 8940,
+      "from": "S18",
+      "to": "S19",
+      "fromTitle": "蒸汽波",
+      "toTitle": "竖屏短视频",
+      "still": "output/previews/Q1/crossings/seam-19-t149.000.png",
+      "bytes": 1918603,
+      "seamScreenX": 1030.3,
+      "cameraX": 28612.7099,
+      "zoom": 1.035,
+      "worldX": 28685,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 63.02,
+      "stdevLuma": 67.83,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 20,
+      "t": 157,
+      "frame": 9420,
+      "from": "S19",
+      "to": "S20",
+      "fromTitle": "竖屏短视频",
+      "toTitle": "代码美学",
+      "still": "output/previews/Q1/crossings/seam-20-t157.000.png",
+      "bytes": 1686435,
+      "seamScreenX": 1030.3,
+      "cameraX": 30122.7099,
+      "zoom": 1.035,
+      "worldX": 30195,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 21.8,
+      "stdevLuma": 33.1,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    },
+    {
+      "index": 21,
+      "t": 165,
+      "frame": 9900,
+      "from": "S20",
+      "to": "Outro",
+      "fromTitle": "代码美学",
+      "toTitle": "尾声 · 二十份答卷",
+      "still": "output/previews/Q1/crossings/seam-21-t165.000.png",
+      "bytes": 1429175,
+      "seamScreenX": 1029.09,
+      "cameraX": 31633.9554,
+      "zoom": 1.035,
+      "worldX": 31705,
+      "localX": {
+        "old": 1505,
+        "next": -5
+      },
+      "groundY": {
+        "old": 840,
+        "next": 840
+      },
+      "slope": {
+        "old": 0,
+        "next": 0
+      },
+      "maxJointDiffWorld": 0,
+      "meanLuma": 34.37,
+      "stdevLuma": 53.37,
+      "isDownbeat": true,
+      "downbeatPulse": 1,
+      "localBar": 1
+    }
+  ],
+  "composition": {
+    "id": "F4-Film-177s",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "durationInFrames": 10620
+  },
+  "renderMs": 15210,
+  "overview": {
+    "file": "output/previews/Q1/F4-all-21-crossings.png",
+    "width": 1920,
+    "height": 729,
+    "cols": 7,
+    "rows": 3,
+    "cellW": 262,
+    "cellH": 147
+  },
+  "detail": {
+    "file": "output/previews/Q1/F4-all-21-crossings-detail.png",
+    "width": 1920,
+    "height": 2963,
+    "cols": 3,
+    "rows": 7,
+    "cellW": 620,
+    "cellH": 349
+  },
+  "checks": {
+    "count": true,
+    "integerFrames": true,
+    "downbeats": true,
+    "seamWorldX": true,
+    "seamLocalX": true,
+    "flatGround": true,
+    "zeroSlope": true,
+    "poseIdentity": true,
+    "seamOnScreen": true,
+    "notBlack": false,
+    "allSeamsPresent": true
+  },
+  "pass": false
+}

@@ -1,0 +1,424 @@
+{
+  "kind": "f4-preview-check",
+  "at": "2026-11-28T15:03:56.508Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "node": "v24.19.0",
+  "film": {
+    "id": "F4-Film-177s",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "durationInFrames": 10620,
+    "durationSeconds": 177,
+    "sections": 22,
+    "crossings": 21
+  },
+  "checkpoints": [
+    {
+      "t": 0,
+      "expected": {
+        "section": "intro",
+        "localT": 0,
+        "localBar": 0,
+        "bar": 0,
+        "beatInBar": 3
+      },
+      "readout": {
+        "t": 0,
+        "section": "intro",
+        "localT": 0,
+        "localBar": 0,
+        "bar": 0,
+        "beatInBar": 3,
+        "slot": 0,
+        "sceneId": "Intro",
+        "worldX": 300,
+        "zoom": 1,
+        "panels": 2
+      },
+      "dom": {
+        "section": "intro",
+        "localT": "0.000 s",
+        "bar": "弱起 bar 0 · beat 3.0"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t0.000.png",
+        "meanLuma": 140.99
+      },
+      "pass": true
+    },
+    {
+      "t": 5,
+      "expected": {
+        "section": "S01",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 3,
+        "beatInBar": 1
+      },
+      "readout": {
+        "t": 5,
+        "section": "S01",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 3,
+        "beatInBar": 1,
+        "slot": 1,
+        "sceneId": "S01",
+        "worldX": 1505,
+        "zoom": 1.035,
+        "panels": 2
+      },
+      "dom": {
+        "section": "S01",
+        "localT": "0.000 s",
+        "bar": "bar 3 · beat 1.00 ★"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t5.000.png",
+        "meanLuma": 172.65
+      },
+      "pass": true
+    },
+    {
+      "t": 29,
+      "expected": {
+        "section": "S04",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 15,
+        "beatInBar": 1
+      },
+      "readout": {
+        "t": 29,
+        "section": "S04",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 15,
+        "beatInBar": 1,
+        "slot": 4,
+        "sceneId": "S04",
+        "worldX": 6035,
+        "zoom": 1.035,
+        "panels": 2
+      },
+      "dom": {
+        "section": "S04",
+        "localT": "0.000 s",
+        "bar": "bar 15 · beat 1.00 ★"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t29.000.png",
+        "meanLuma": 131.52
+      },
+      "pass": true
+    },
+    {
+      "t": 69,
+      "expected": {
+        "section": "S09",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 35,
+        "beatInBar": 1
+      },
+      "readout": {
+        "t": 69,
+        "section": "S09",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 35,
+        "beatInBar": 1,
+        "slot": 9,
+        "sceneId": "S09",
+        "worldX": 13585,
+        "zoom": 1.035,
+        "panels": 2
+      },
+      "dom": {
+        "section": "S09",
+        "localT": "0.000 s",
+        "bar": "bar 35 · beat 1.00 ★"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t69.000.png",
+        "meanLuma": 176.05
+      },
+      "pass": true
+    },
+    {
+      "t": 117,
+      "expected": {
+        "section": "S15",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 59,
+        "beatInBar": 1
+      },
+      "readout": {
+        "t": 117,
+        "section": "S15",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 59,
+        "beatInBar": 1,
+        "slot": 15,
+        "sceneId": "S15",
+        "worldX": 22645,
+        "zoom": 1.035,
+        "panels": 2
+      },
+      "dom": {
+        "section": "S15",
+        "localT": "0.000 s",
+        "bar": "bar 59 · beat 1.00 ★"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t117.000.png",
+        "meanLuma": 31.32
+      },
+      "pass": true
+    },
+    {
+      "t": 165,
+      "expected": {
+        "section": "outro",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 83,
+        "beatInBar": 1
+      },
+      "readout": {
+        "t": 165,
+        "section": "outro",
+        "localT": 0,
+        "localBar": 1,
+        "bar": 83,
+        "beatInBar": 1,
+        "slot": 21,
+        "sceneId": "Outro",
+        "worldX": 31705,
+        "zoom": 1.035,
+        "panels": 2
+      },
+      "dom": {
+        "section": "outro",
+        "localT": "0.000 s",
+        "bar": "bar 83 · beat 1.00 ★"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t165.000.png",
+        "meanLuma": 35.68
+      },
+      "pass": true
+    },
+    {
+      "t": 171,
+      "expected": {
+        "section": "outro",
+        "localT": 6,
+        "localBar": 4,
+        "bar": 86,
+        "beatInBar": 1
+      },
+      "readout": {
+        "t": 171,
+        "section": "outro",
+        "localT": 6,
+        "localBar": 4,
+        "bar": 86,
+        "beatInBar": 1,
+        "slot": 21,
+        "sceneId": "Outro",
+        "worldX": 32837.5,
+        "zoom": 0.96,
+        "panels": 1
+      },
+      "dom": {
+        "section": "outro",
+        "localT": "6.000 s",
+        "bar": "bar 86 · beat 1.00 ★"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t171.000.png",
+        "meanLuma": 54.2
+      },
+      "pass": true
+    },
+    {
+      "t": 177,
+      "expected": {
+        "section": "outro",
+        "localT": 12,
+        "localBar": 6,
+        "bar": 88,
+        "beatInBar": 5
+      },
+      "readout": {
+        "t": 177,
+        "section": "outro",
+        "localT": 12,
+        "localBar": 6,
+        "bar": 88,
+        "beatInBar": 5,
+        "slot": 21,
+        "sceneId": "Outro",
+        "worldX": 33970,
+        "zoom": 2.02,
+        "panels": 1
+      },
+      "dom": {
+        "section": "outro",
+        "localT": "12.000 s",
+        "bar": "bar 88 · beat 5.00"
+      },
+      "canvas": {
+        "file": "output/previews/Q1/preview-canvas-t177.000.png",
+        "meanLuma": 45.97
+      },
+      "pass": true
+    }
+  ],
+  "interactions": [
+    {
+      "name": "play/pause button",
+      "playing": true,
+      "advanced": true,
+      "pausedStable": true,
+      "pass": true
+    },
+    {
+      "name": "scrub slider -> 69 s",
+      "before": 0.950099999999995,
+      "after": 0.9500000019,
+      "value": 0.9500000019,
+      "pass": true
+    },
+    {
+      "name": "Space toggles play",
+      "before": 0.9500000019,
+      "after": 1.1667000019000007,
+      "value": true,
+      "pass": true
+    },
+    {
+      "name": "ArrowRight steps one frame",
+      "before": 1.2499000019000015,
+      "after": 69.01666666666667,
+      "value": 69.01666666666667,
+      "pass": true
+    },
+    {
+      "name": "crossing button 07 -> seam 7",
+      "before": 69.01666666666667,
+      "after": 53,
+      "value": 53,
+      "pass": true
+    },
+    {
+      "name": "section list -> S19 (slot 19)",
+      "before": 53,
+      "after": 149,
+      "value": 149,
+      "pass": true
+    },
+    {
+      "name": "toggle hud",
+      "value": false,
+      "canvasChanged": true,
+      "pass": true
+    },
+    {
+      "name": "toggle seam",
+      "value": false,
+      "canvasChanged": true,
+      "pass": true
+    },
+    {
+      "name": "toggle beat",
+      "value": true,
+      "canvasChanged": true,
+      "pass": true
+    },
+    {
+      "name": "toggle probe",
+      "value": true,
+      "canvasChanged": false,
+      "pass": true
+    }
+  ],
+  "consoleErrors": [],
+  "exceptions": [],
+  "pageErrors": [],
+  "ready": true,
+  "filmInPage": "{\"id\":\"F4-Film-177s\",\"width\":1920,\"height\":1080,\"fps\":60,\"durationInFrames\":10620,\"durationSeconds\":177,\"sections\":22,\"crossings\":21}",
+  "uiScreenshots": [
+    "output/previews/Q1/preview-ui-t0.000.png",
+    "output/previews/Q1/preview-ui-t69.000.png",
+    "output/previews/Q1/preview-ui-t177.000.png"
+  ],
+  "rendererComparison": [
+    {
+      "t": 5,
+      "preview": ".tmp/preview-canvas-t5.000.png",
+      "renderer": ".tmp/renderer-frame-300.png",
+      "size": {
+        "preview": [
+          1920,
+          1080,
+          3
+        ],
+        "renderer": [
+          1920,
+          1080,
+          3
+        ]
+      },
+      "bytes": {
+        "preview": 6220800,
+        "renderer": 6220800
+      },
+      "differingBytes": 132,
+      "diffPct": 0.0021,
+      "maxChannelDiff": 90,
+      "pass": false
+    },
+    {
+      "t": 69,
+      "preview": ".tmp/preview-canvas-t69.000.png",
+      "renderer": ".tmp/renderer-frame-4140.png",
+      "size": {
+        "preview": [
+          1920,
+          1080,
+          3
+        ],
+        "renderer": [
+          1920,
+          1080,
+          3
+        ]
+      },
+      "bytes": {
+        "preview": 6220800,
+        "renderer": 6220800
+      },
+      "differingBytes": 0,
+      "diffPct": 0,
+      "maxChannelDiff": 0,
+      "pass": true
+    }
+  ],
+  "errorCount": 0,
+  "pass": false,
+  "summary": {
+    "checkpoints": 8,
+    "checkpointsPassed": 8,
+    "interactions": 10,
+    "interactionsPassed": 10,
+    "comparisons": 2,
+    "comparisonsPassed": 1,
+    "errorCount": 0,
+    "pass": false
+  }
+}

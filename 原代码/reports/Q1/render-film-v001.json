@@ -1,0 +1,164 @@
+{
+  "kind": "q1-render-film",
+  "at": "2026-11-28T16:05:42.396Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "output": "output/pelican-6000-v001.mp4",
+  "audioInput": "output/audio/pelican-6000-soundtrack-v001.wav",
+  "totalWallMs": 415951,
+  "concurrency": 2,
+  "segments": [
+    {
+      "id": "seg-01-intro-s04",
+      "start": 0,
+      "end": 37,
+      "frames": 2220,
+      "reused": true,
+      "ms": 0,
+      "bytes": 52169100
+    },
+    {
+      "id": "seg-02-s05-s09",
+      "start": 37,
+      "end": 77,
+      "frames": 2400,
+      "reused": true,
+      "ms": 0,
+      "bytes": 60526611
+    },
+    {
+      "id": "seg-03-s10-s14",
+      "start": 77,
+      "end": 117,
+      "frames": 2400,
+      "reused": true,
+      "ms": 0,
+      "bytes": 72052828
+    },
+    {
+      "id": "seg-04-s15-s18",
+      "start": 117,
+      "end": 149,
+      "frames": 1920,
+      "reused": true,
+      "ms": 0,
+      "bytes": 40142896
+    },
+    {
+      "id": "seg-05-s19-outro",
+      "start": 149,
+      "end": 177,
+      "frames": 1680,
+      "reused": true,
+      "ms": 0,
+      "bytes": 37284093
+    }
+  ],
+  "video": {
+    "codec": "h264",
+    "profile": "High",
+    "width": 1920,
+    "height": 1080,
+    "rFrameRate": "60/1",
+    "avgFrameRate": "60/1",
+    "frames": 10620,
+    "pixFmt": "yuv420p",
+    "colorSpace": "bt709",
+    "colorPrimaries": "bt709",
+    "colorTransfer": "bt709"
+  },
+  "audio": {
+    "codec": "aac",
+    "sampleRate": 48000,
+    "channels": 2,
+    "channelLayout": "stereo",
+    "bitRate": 261936,
+    "integratedLufs": -15.9,
+    "truePeakDbfs": -2
+  },
+  "format": {
+    "duration": 177,
+    "bytes": 268121786,
+    "bitRate": 12118498
+  },
+  "fullDecode": {
+    "ok": true,
+    "stderr": ""
+  },
+  "lumaSamples": [
+    {
+      "t": 2,
+      "meanLuma": 159.55,
+      "stdevLuma": 95.84,
+      "notBlack": true
+    },
+    {
+      "t": 5,
+      "meanLuma": 170.86,
+      "stdevLuma": 70.51,
+      "notBlack": true
+    },
+    {
+      "t": 49,
+      "meanLuma": 179.33,
+      "stdevLuma": 70.66,
+      "notBlack": true
+    },
+    {
+      "t": 105,
+      "meanLuma": 87.46,
+      "stdevLuma": 72.39,
+      "notBlack": true
+    },
+    {
+      "t": 117,
+      "meanLuma": 29.14,
+      "stdevLuma": 35.37,
+      "notBlack": true
+    },
+    {
+      "t": 121,
+      "meanLuma": 26.58,
+      "stdevLuma": 39.6,
+      "notBlack": true
+    },
+    {
+      "t": 143,
+      "meanLuma": 92.63,
+      "stdevLuma": 90.34,
+      "notBlack": true
+    },
+    {
+      "t": 165,
+      "meanLuma": 33.45,
+      "stdevLuma": 53.15,
+      "notBlack": true
+    },
+    {
+      "t": 171,
+      "meanLuma": 51.93,
+      "stdevLuma": 59.92,
+      "notBlack": true
+    },
+    {
+      "t": 176.9,
+      "meanLuma": 45.85,
+      "stdevLuma": 38.54,
+      "notBlack": true
+    }
+  ],
+  "checks": {
+    "videoCodecH264": true,
+    "width1920": true,
+    "height1080": true,
+    "fps60": true,
+    "frames10620": true,
+    "yuv420p": true,
+    "bt709": true,
+    "audioCodecAac": true,
+    "audio48kStereo": true,
+    "duration177": true,
+    "fullDecodeOk": true,
+    "allSamplesNotBlack": true
+  },
+  "pass": true
+}

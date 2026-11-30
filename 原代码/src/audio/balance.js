@@ -1,0 +1,110 @@
+// Per-voice trim, measured with browser.__CALIBRATE__ (dry, vel = 1).
+//
+// The instruments were written with musical dynamics first; these trims bring
+// every family to a common working level so the arrangement (not the synth
+// default) decides who is in front. Values are linear velocity multipliers.
+export const VOICE_TRIM = {
+  // bowed / pads
+  strings: 5.25,
+  cello: 3.0,
+  doubleBass: 1.9,
+  choir: 8.6,
+  softPad: 8.3,
+  organ: 1.3,
+  // voices
+  chant: 4.7,
+  // plucked
+  harp: 2.2,
+  pipa: 2.8,
+  ruan: 2.6,
+  guqin: 1.8,
+  shamisen: 8.4,
+  sitar: 3.3,
+  tanpura: 2.4,
+  koto: 2.6,
+  // winds
+  dizi: 2.5,
+  ney: 3.0,
+  xiao: 2.7,
+  ocarina: 2.4,
+  suling: 2.6,
+  // metal
+  bianzhong: 4.3,
+  gamelan: 2.75,
+  gong: 3.2,
+  bowl: 3.0,
+  bell: 1.86,
+  // keys / fm
+  piano: 2.75,
+  epiano: 2.4,
+  sax: 2.2,
+  fmBell: 4.6,
+  // drums
+  djembe: 2.85,
+  darbuka: 2.8,
+  tabla: 3.85,
+  frameDrum: 3.0,
+  taiko: 1.66,
+  kendang: 3.0,
+  logDrum: 3.2,
+  timpani: 1.6,
+  kick: 2.2,
+  clap: 2.4,
+  noiseDrum: 2.2,
+  shaker: 2.7,
+  woodblock: 3.4,
+  sistrum: 3.0,
+  rainstick: 3.4,
+  // synths
+  pulseLead: 4.2,
+  triangleBass: 3.3,
+  chipStab: 3.2,
+  popPluck: 2.1,
+  subBass: 1.9,
+  synthArp: 7.4,
+  celesta: 4.0,
+  theremin: 3.6,
+  pureSine: 4.4,
+  uiTick: 3.5,
+  // hybrid
+  water: 3.2,
+  bird: 3.4,
+  wind: 2.0,
+  // sfx
+  chain: 2.8,
+  spokes: 3.0,
+  brush: 3.0,
+  handprint: 3.0,
+  stamp: 3.2,
+  paper: 0.5,
+  whoosh: 2.1,
+  riser: 2.3,
+  impact: 3.05,
+  shimmer: 3.0,
+  click: 3.8,
+  pop: 3.0,
+  bubble: 3.2,
+  coin: 2.1,
+  oneUp: 2.2,
+  jump: 2.8,
+  likePop: 2.6,
+  messagePop: 3.0,
+  windowShake: 3.2,
+  shutter: 3.4,
+  glitch: 3.2,
+  tapeStop: 3.0,
+  hum: 1.0,
+  sineBeep: 3.4,
+  scream: 2.2,
+  lissajous: 2.6,
+  heartbeat: 2.2,
+  crowd: 1.8,
+  horseHoof: 3.0,
+  dogBark: 3.4,
+  boatHorn: 2.4,
+  freezeBreath: 2.4,
+};
+
+export function trimFor(inst) {
+  return VOICE_TRIM[inst] ?? 1;
+}

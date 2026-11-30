@@ -1,0 +1,1528 @@
+{
+  "kind": "f4-determinism",
+  "at": "2026-11-28T15:01:22.122Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "node": "v24.19.0",
+  "film": {
+    "id": "F4-Film-177s",
+    "width": 1920,
+    "height": 1080,
+    "fps": 60,
+    "durationInFrames": 10620,
+    "durationSeconds": 177,
+    "sections": 22,
+    "crossings": 21
+  },
+  "profile": "standard",
+  "seed": 20261117,
+  "samples": 16,
+  "staticScan": {
+    "root": "src/scenes/**",
+    "files": [
+      {
+        "file": "src/scenes/Intro/engraving.js",
+        "lines": 927,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/index.js",
+        "lines": 80,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/ink.js",
+        "lines": 293,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/mathx.js",
+        "lines": 160,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/ornament.js",
+        "lines": 256,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/palette.js",
+        "lines": 153,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/paper.js",
+        "lines": 337,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/plate.js",
+        "lines": 136,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/quote.js",
+        "lines": 93,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/rider.js",
+        "lines": 778,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Intro/title.js",
+        "lines": 152,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/atmosphere.js",
+        "lines": 144,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/bay.js",
+        "lines": 487,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/camera.js",
+        "lines": 90,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/flash.js",
+        "lines": 62,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/frames.js",
+        "lines": 234,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/index.js",
+        "lines": 108,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/mathx.js",
+        "lines": 246,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/palette.js",
+        "lines": 241,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/rider.js",
+        "lines": 749,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/room.js",
+        "lines": 496,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/Outro/subtitles.js",
+        "lines": 118,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/bovine.js",
+        "lines": 324,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/brushes.js",
+        "lines": 327,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/glyph.js",
+        "lines": 370,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/herd.js",
+        "lines": 179,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/index.js",
+        "lines": 79,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/painter.js",
+        "lines": 254,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/palette.js",
+        "lines": 148,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/plate.js",
+        "lines": 102,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/rider.js",
+        "lines": 565,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/staticArt.js",
+        "lines": 500,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/terrain.js",
+        "lines": 150,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/texture.js",
+        "lines": 526,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S01/title.js",
+        "lines": 138,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/figures.js",
+        "lines": 804,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/geom.js",
+        "lines": 291,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/glyphs.js",
+        "lines": 506,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/index.js",
+        "lines": 77,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/palette.js",
+        "lines": 230,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/plate.js",
+        "lines": 411,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/props.js",
+        "lines": 449,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/rider.js",
+        "lines": 796,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S02/wall.js",
+        "lines": 542,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/cloud.js",
+        "lines": 368,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/figures.js",
+        "lines": 994,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/index.js",
+        "lines": 84,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/live.js",
+        "lines": 160,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/palette.js",
+        "lines": 189,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/plate.js",
+        "lines": 992,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/relief.js",
+        "lines": 421,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S03/rider.js",
+        "lines": 611,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/banner.js",
+        "lines": 129,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/composition.js",
+        "lines": 164,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/figure.js",
+        "lines": 530,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/geo.js",
+        "lines": 302,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/index.js",
+        "lines": 69,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/palette.js",
+        "lines": 129,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/plate.js",
+        "lines": 58,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/rider.js",
+        "lines": 372,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S04/scenery.js",
+        "lines": 438,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/cache.js",
+        "lines": 49,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/composition.js",
+        "lines": 343,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/index.js",
+        "lines": 81,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/inkx.js",
+        "lines": 244,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/mountain.js",
+        "lines": 1079,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/palette.js",
+        "lines": 113,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/plate.js",
+        "lines": 399,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/range.js",
+        "lines": 290,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/rider.js",
+        "lines": 849,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/scenery.js",
+        "lines": 959,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/terrain.js",
+        "lines": 88,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S05/trees.js",
+        "lines": 303,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/bridge.js",
+        "lines": 279,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/cache.js",
+        "lines": 54,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/cast.js",
+        "lines": 217,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/crowd.js",
+        "lines": 541,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/geo.js",
+        "lines": 286,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/houses.js",
+        "lines": 278,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/index.js",
+        "lines": 89,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/layout.js",
+        "lines": 89,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/palette.js",
+        "lines": 127,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/plate.js",
+        "lines": 579,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/rider.js",
+        "lines": 838,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/river.js",
+        "lines": 390,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/terrain.js",
+        "lines": 78,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/title.js",
+        "lines": 65,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S06/trees.js",
+        "lines": 244,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/cache.js",
+        "lines": 48,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/cast.js",
+        "lines": 380,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/codex.js",
+        "lines": 604,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/geo.js",
+        "lines": 409,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/glyphs.js",
+        "lines": 752,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/index.js",
+        "lines": 97,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/palette.js",
+        "lines": 206,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/paper.js",
+        "lines": 326,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/plate.js",
+        "lines": 165,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/rider.js",
+        "lines": 844,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/temple.js",
+        "lines": 474,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/terrain.js",
+        "lines": 119,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S07/titlefont.js",
+        "lines": 10,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/border.js",
+        "lines": 243,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/cache.js",
+        "lines": 56,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/court.js",
+        "lines": 460,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/garden.js",
+        "lines": 805,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/geo.js",
+        "lines": 415,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/index.js",
+        "lines": 106,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/palette.js",
+        "lines": 155,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/plate.js",
+        "lines": 293,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/rider.js",
+        "lines": 700,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S08/terrace.js",
+        "lines": 165,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/creatures.js",
+        "lines": 505,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/flora.js",
+        "lines": 296,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/index.js",
+        "lines": 80,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/inkx.js",
+        "lines": 193,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/live.js",
+        "lines": 402,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/palette.js",
+        "lines": 158,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/plate.js",
+        "lines": 84,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/rider.js",
+        "lines": 804,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S09/scenery.js",
+        "lines": 656,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/bike.js",
+        "lines": 405,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/chorus.js",
+        "lines": 371,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/cloth.js",
+        "lines": 667,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/fx.js",
+        "lines": 244,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/gunungan.js",
+        "lines": 669,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/index.js",
+        "lines": 116,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/log.js",
+        "lines": 244,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/motion.js",
+        "lines": 121,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/palette.js",
+        "lines": 170,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/puppet.js",
+        "lines": 855,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S10/rods.js",
+        "lines": 215,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/foreground.js",
+        "lines": 17,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/geo.js",
+        "lines": 354,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/index.js",
+        "lines": 132,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/land.js",
+        "lines": 498,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/palette.js",
+        "lines": 143,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/paper.js",
+        "lines": 109,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/props.js",
+        "lines": 211,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/rider.js",
+        "lines": 807,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/road.js",
+        "lines": 544,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/station.js",
+        "lines": 743,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/terrain.js",
+        "lines": 31,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/title.js",
+        "lines": 102,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S11/weather.js",
+        "lines": 112,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/cache.js",
+        "lines": 58,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/cypress.js",
+        "lines": 441,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/geo.js",
+        "lines": 241,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/index.js",
+        "lines": 108,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/land.js",
+        "lines": 740,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/milestone.js",
+        "lines": 257,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/palette.js",
+        "lines": 223,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/plate.js",
+        "lines": 91,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/rider.js",
+        "lines": 987,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/sky.js",
+        "lines": 647,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S12/strokes.js",
+        "lines": 171,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/bridge.js",
+        "lines": 290,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/cache.js",
+        "lines": 59,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/figure.js",
+        "lines": 407,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/geo.js",
+        "lines": 295,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/index.js",
+        "lines": 91,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/palette.js",
+        "lines": 177,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/plate.js",
+        "lines": 122,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/rider.js",
+        "lines": 950,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/sky.js",
+        "lines": 343,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/strokes.js",
+        "lines": 273,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S13/water.js",
+        "lines": 238,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/architecture.js",
+        "lines": 1510,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/conduit.js",
+        "lines": 366,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/film.js",
+        "lines": 182,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/index.js",
+        "lines": 100,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/motion.js",
+        "lines": 91,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/palette.js",
+        "lines": 68,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/rider.js",
+        "lines": 1249,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S14/terrain.js",
+        "lines": 201,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/afterglow.js",
+        "lines": 63,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/gag.js",
+        "lines": 192,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/glass.js",
+        "lines": 507,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/hand.js",
+        "lines": 305,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/index.js",
+        "lines": 113,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/intake.js",
+        "lines": 251,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/mathx.js",
+        "lines": 175,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/palette.js",
+        "lines": 71,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/panel.js",
+        "lines": 586,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/rider.js",
+        "lines": 437,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/screen.js",
+        "lines": 26,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S15/trace.js",
+        "lines": 129,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/backdrop.js",
+        "lines": 338,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/index.js",
+        "lines": 96,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/motion.js",
+        "lines": 184,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/palette.js",
+        "lines": 188,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/pixel.js",
+        "lines": 345,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/props.js",
+        "lines": 463,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/rider.js",
+        "lines": 532,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S16/terrain.js",
+        "lines": 291,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/avatars.js",
+        "lines": 193,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/chat.js",
+        "lines": 308,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/chrome.js",
+        "lines": 245,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/composer.js",
+        "lines": 180,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/contacts.js",
+        "lines": 168,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/desktop.js",
+        "lines": 161,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/fx.js",
+        "lines": 97,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/gifViewer.js",
+        "lines": 524,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/index.js",
+        "lines": 131,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/palette.js",
+        "lines": 575,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/pixel.js",
+        "lines": 315,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/rider.js",
+        "lines": 563,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S17/time.js",
+        "lines": 237,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/draw.js",
+        "lines": 324,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/effects.js",
+        "lines": 175,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/index.js",
+        "lines": 87,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/motion.js",
+        "lines": 186,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/palette.js",
+        "lines": 319,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/pelican.js",
+        "lines": 1343,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/props.js",
+        "lines": 1401,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S18/sky.js",
+        "lines": 387,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/appUi.js",
+        "lines": 422,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/draw.js",
+        "lines": 429,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/fx.js",
+        "lines": 284,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/index.js",
+        "lines": 162,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/mathx.js",
+        "lines": 79,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/palette.js",
+        "lines": 160,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/phone.js",
+        "lines": 383,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/rider.js",
+        "lines": 1009,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/sides.js",
+        "lines": 311,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S19/world.js",
+        "lines": 472,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/chrome.js",
+        "lines": 492,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/code.js",
+        "lines": 727,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/draw.js",
+        "lines": 333,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/index.js",
+        "lines": 165,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/mathx.js",
+        "lines": 77,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/motion.js",
+        "lines": 106,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/overlay.js",
+        "lines": 505,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/palette.js",
+        "lines": 118,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/preview.js",
+        "lines": 369,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/S20/rider.js",
+        "lines": 933,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/film.js",
+        "lines": 146,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/hud.js",
+        "lines": 311,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/kit/curve.js",
+        "lines": 56,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/kit/grounds.js",
+        "lines": 88,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/kit/skeleton.js",
+        "lines": 938,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/registry.js",
+        "lines": 272,
+        "offences": 0
+      },
+      {
+        "file": "src/scenes/track.js",
+        "lines": 45,
+        "offences": 0
+      }
+    ],
+    "rules": [
+      {
+        "id": "math-random",
+        "why": "unseeded randomness",
+        "source": "Math\\.random"
+      },
+      {
+        "id": "date",
+        "why": "wall clock",
+        "source": "\\bDate\\b"
+      },
+      {
+        "id": "performance-now",
+        "why": "wall clock",
+        "source": "performance\\s*\\.\\s*now"
+      },
+      {
+        "id": "frame-count",
+        "why": "frame counter state",
+        "source": "\\bframeCount\\b|\\bframeCounter\\b"
+      },
+      {
+        "id": "timers",
+        "why": "time-driven scheduling",
+        "source": "\\bsetTimeout\\b|\\bsetInterval\\b|\\brequestAnimationFrame\\b"
+      },
+      {
+        "id": "dom",
+        "why": "DOM / global state",
+        "source": "\\bdocument\\s*\\.|\\bwindow\\s*\\.|\\bglobalThis\\b"
+      },
+      {
+        "id": "storage",
+        "why": "persistent state",
+        "source": "\\blocalStorage\\b|\\bsessionStorage\\b|\\bindexedDB\\b"
+      },
+      {
+        "id": "eval",
+        "why": "dynamic code",
+        "source": "\\beval\\s*\\(|\\bnew\\s+Function\\s*\\("
+      },
+      {
+        "id": "top-level-let",
+        "why": "module-level mutable binding",
+        "source": "^(?:let|var)\\s+[A-Za-z_$]"
+      },
+      {
+        "id": "export-let",
+        "why": "exported mutable binding",
+        "source": "^export\\s+(?:let|var)\\s+"
+      },
+      {
+        "id": "module-mutation",
+        "why": "module-scope mutation",
+        "source": "^[A-Za-z_$][\\w$]*\\s*(?:\\+\\+|--|\\+=|-=|\\*=|\\/=|=)(?!=)"
+      }
+    ],
+    "offences": [],
+    "pass": true
+  },
+  "crossChecks": [
+    {
+      "file": "src/scenes/film.js",
+      "note": "film entry",
+      "bytes": 5215,
+      "hasDate": false,
+      "hasRandom": false
+    },
+    {
+      "file": "src/scenes/registry.js",
+      "note": "scene registry",
+      "bytes": 10261,
+      "hasDate": false,
+      "hasRandom": false
+    },
+    {
+      "file": "src/scenes/hud.js",
+      "note": "diagnostic HUD",
+      "bytes": 9950,
+      "hasDate": false,
+      "hasRandom": false
+    }
+  ],
+  "renderProbe": {
+    "fillmFrames": 10620,
+    "probeFrames": [
+      0,
+      69,
+      300,
+      780,
+      920,
+      1571,
+      1652,
+      2083,
+      4140,
+      6369,
+      6659,
+      6990,
+      9303,
+      9660,
+      10597,
+      10619
+    ],
+    "shuffledOrder": [
+      780,
+      9660,
+      10597,
+      6990,
+      300,
+      6659,
+      1652,
+      69,
+      920,
+      10619,
+      1571,
+      4140,
+      6369,
+      2083,
+      0,
+      9303
+    ],
+    "passes": [
+      {
+        "id": "A",
+        "order": "ascending",
+        "concurrency": 3
+      },
+      {
+        "id": "B",
+        "order": "shuffled",
+        "concurrency": 1
+      },
+      {
+        "id": "C",
+        "order": "ascending",
+        "concurrency": 4
+      }
+    ],
+    "rows": [
+      {
+        "frame": 0,
+        "t": 0,
+        "bytes": 2409554,
+        "hashAscendingC3": "056f9e65c6b362cf5c9baacb43d7a56156f149175ba8719d660b95995694bd69",
+        "hashShuffledC1": "056f9e65c6b362cf5c9baacb43d7a56156f149175ba8719d660b95995694bd69",
+        "hashAscendingC4": "056f9e65c6b362cf5c9baacb43d7a56156f149175ba8719d660b95995694bd69",
+        "equal": true
+      },
+      {
+        "frame": 69,
+        "t": 1.15,
+        "bytes": 2410768,
+        "hashAscendingC3": "229974571bbdc355f62eb2feb2af2c98a8f554622a31d3283474383cee9f14ab",
+        "hashShuffledC1": "229974571bbdc355f62eb2feb2af2c98a8f554622a31d3283474383cee9f14ab",
+        "hashAscendingC4": "229974571bbdc355f62eb2feb2af2c98a8f554622a31d3283474383cee9f14ab",
+        "equal": true
+      },
+      {
+        "frame": 300,
+        "t": 5,
+        "bytes": 3036684,
+        "hashAscendingC3": "4bb985f6259fb3df064a1f2df3bdbc4fe328ae41d11a19aab878157742c1d99c",
+        "hashShuffledC1": "4bb985f6259fb3df064a1f2df3bdbc4fe328ae41d11a19aab878157742c1d99c",
+        "hashAscendingC4": "4bb985f6259fb3df064a1f2df3bdbc4fe328ae41d11a19aab878157742c1d99c",
+        "equal": true
+      },
+      {
+        "frame": 780,
+        "t": 13,
+        "bytes": 2404964,
+        "hashAscendingC3": "7fabc0f8da550f492dd274c9dae8089a204bb3271ffd38e6b4c823bb6886cfa0",
+        "hashShuffledC1": "7fabc0f8da550f492dd274c9dae8089a204bb3271ffd38e6b4c823bb6886cfa0",
+        "hashAscendingC4": "7fabc0f8da550f492dd274c9dae8089a204bb3271ffd38e6b4c823bb6886cfa0",
+        "equal": true
+      },
+      {
+        "frame": 920,
+        "t": 15.333333333333334,
+        "bytes": 1986514,
+        "hashAscendingC3": "95be211fe493332e6b3d2bc54b02b82f7dd62f7b3f7beace7ec615529a05f75b",
+        "hashShuffledC1": "95be211fe493332e6b3d2bc54b02b82f7dd62f7b3f7beace7ec615529a05f75b",
+        "hashAscendingC4": "95be211fe493332e6b3d2bc54b02b82f7dd62f7b3f7beace7ec615529a05f75b",
+        "equal": true
+      },
+      {
+        "frame": 1571,
+        "t": 26.183333333333334,
+        "bytes": 2221418,
+        "hashAscendingC3": "d2fd10d7a1235cc0faac4876e474a969fdc5544aa4bbcfd49a52c627ee879b1b",
+        "hashShuffledC1": "d2fd10d7a1235cc0faac4876e474a969fdc5544aa4bbcfd49a52c627ee879b1b",
+        "hashAscendingC4": "d2fd10d7a1235cc0faac4876e474a969fdc5544aa4bbcfd49a52c627ee879b1b",
+        "equal": true
+      },
+      {
+        "frame": 1652,
+        "t": 27.533333333333335,
+        "bytes": 2256793,
+        "hashAscendingC3": "595c4fdb7dd51fe3146632662701b0cb4fcd95670539bab83325b6491c305667",
+        "hashShuffledC1": "595c4fdb7dd51fe3146632662701b0cb4fcd95670539bab83325b6491c305667",
+        "hashAscendingC4": "595c4fdb7dd51fe3146632662701b0cb4fcd95670539bab83325b6491c305667",
+        "equal": true
+      },
+      {
+        "frame": 2083,
+        "t": 34.71666666666667,
+        "bytes": 2290425,
+        "hashAscendingC3": "47e4b03d4d01b3972ed7d33a04517cd7a29c5a884b1138c092ea154112127fe0",
+        "hashShuffledC1": "47e4b03d4d01b3972ed7d33a04517cd7a29c5a884b1138c092ea154112127fe0",
+        "hashAscendingC4": "47e4b03d4d01b3972ed7d33a04517cd7a29c5a884b1138c092ea154112127fe0",
+        "equal": true
+      },
+      {
+        "frame": 4140,
+        "t": 69,
+        "bytes": 1820377,
+        "hashAscendingC3": "a17ebeaf2ef92ec35a48d8c46d9bc9d3bbf7c0eb6fe97855006290087bee9921",
+        "hashShuffledC1": "a17ebeaf2ef92ec35a48d8c46d9bc9d3bbf7c0eb6fe97855006290087bee9921",
+        "hashAscendingC4": "a17ebeaf2ef92ec35a48d8c46d9bc9d3bbf7c0eb6fe97855006290087bee9921",
+        "equal": true
+      },
+      {
+        "frame": 6369,
+        "t": 106.15,
+        "bytes": 2499585,
+        "hashAscendingC3": "e79773272ec53cf9b58750005b57b9560fceb5e66729ecdc7655bd6dd90cdd38",
+        "hashShuffledC1": "e79773272ec53cf9b58750005b57b9560fceb5e66729ecdc7655bd6dd90cdd38",
+        "hashAscendingC4": "e79773272ec53cf9b58750005b57b9560fceb5e66729ecdc7655bd6dd90cdd38",
+        "equal": true
+      },
+      {
+        "frame": 6659,
+        "t": 110.98333333333333,
+        "bytes": 2188681,
+        "hashAscendingC3": "24ea88a490a9f5681c0e87e004cfe73dcbceb84ac80bde13186fc906a143b986",
+        "hashShuffledC1": "24ea88a490a9f5681c0e87e004cfe73dcbceb84ac80bde13186fc906a143b986",
+        "hashAscendingC4": "24ea88a490a9f5681c0e87e004cfe73dcbceb84ac80bde13186fc906a143b986",
+        "equal": true
+      },
+      {
+        "frame": 6990,
+        "t": 116.5,
+        "bytes": 2018204,
+        "hashAscendingC3": "d7979a928f481e26ecbfa73f0060da748618f0de8ee5f99015e0c6e693310a0a",
+        "hashShuffledC1": "d7979a928f481e26ecbfa73f0060da748618f0de8ee5f99015e0c6e693310a0a",
+        "hashAscendingC4": "d7979a928f481e26ecbfa73f0060da748618f0de8ee5f99015e0c6e693310a0a",
+        "equal": true
+      },
+      {
+        "frame": 9303,
+        "t": 155.05,
+        "bytes": 1962223,
+        "hashAscendingC3": "88b798aa0724151afa83d8effa4ba472442d1be3bd741334b4d88bdc29b3ef54",
+        "hashShuffledC1": "88b798aa0724151afa83d8effa4ba472442d1be3bd741334b4d88bdc29b3ef54",
+        "hashAscendingC4": "88b798aa0724151afa83d8effa4ba472442d1be3bd741334b4d88bdc29b3ef54",
+        "equal": true
+      },
+      {
+        "frame": 9660,
+        "t": 161,
+        "bytes": 1484924,
+        "hashAscendingC3": "caf94d8f02d78fe78ec13831f6709e2b0f38562752ce64f3a7bb17d44875c99f",
+        "hashShuffledC1": "caf94d8f02d78fe78ec13831f6709e2b0f38562752ce64f3a7bb17d44875c99f",
+        "hashAscendingC4": "caf94d8f02d78fe78ec13831f6709e2b0f38562752ce64f3a7bb17d44875c99f",
+        "equal": true
+      },
+      {
+        "frame": 10597,
+        "t": 176.61666666666667,
+        "bytes": 2085743,
+        "hashAscendingC3": "1d6045cbba474b5fc945a2a9abba12c080d728d271b284596aeb1f9266083d00",
+        "hashShuffledC1": "1d6045cbba474b5fc945a2a9abba12c080d728d271b284596aeb1f9266083d00",
+        "hashAscendingC4": "1d6045cbba474b5fc945a2a9abba12c080d728d271b284596aeb1f9266083d00",
+        "equal": true
+      },
+      {
+        "frame": 10619,
+        "t": 176.98333333333332,
+        "bytes": 2065754,
+        "hashAscendingC3": "b7ec2ee36f1576838a541110cb574ad22405eb2cb478219c0382378c33fbb0dc",
+        "hashShuffledC1": "b7ec2ee36f1576838a541110cb574ad22405eb2cb478219c0382378c33fbb0dc",
+        "hashAscendingC4": "b7ec2ee36f1576838a541110cb574ad22405eb2cb478219c0382378c33fbb0dc",
+        "equal": true
+      }
+    ],
+    "mismatches": 0,
+    "pass": true
+  },
+  "pass": true,
+  "summary": {
+    "staticOffences": 0,
+    "scannedFiles": 242,
+    "probeFrames": 16,
+    "mismatches": 0,
+    "pass": true
+  }
+}
