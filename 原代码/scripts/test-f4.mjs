@@ -52,6 +52,7 @@ const NODE = process.execPath;
 
 const results = [];
 const selected = (id) => ONLY.length === 0 || ONLY.includes(id);
+const SKIP = (detail) => ({__skipped: true, detail});
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);
@@ -61,15 +62,24 @@ function near(a, b, eps, label) {
   return a;
 }
 
+function recordOutcome(id, title, outcome, ms) {
+  if (outcome && typeof outcome === 'object' && outcome.__skipped) {
+    results.push({id, title, pass: null, skipped: true, ms, detail: outcome.detail});
+    console.log('SKIP ' + id + ' ' + title + ' (' + ms + 'ms) :: ' + String(outcome.detail).slice(0, 320));
+    return;
+  }
+  const detail = outcome === undefined ? null : outcome;
+  results.push({id, title, pass: true, skipped: false, ms, detail});
+  console.log('PASS ' + id + ' ' + title + ' (' + ms + 'ms)' + (detail ? ' :: ' + String(detail).slice(0, 320) : ''));
+}
+
 function run(id, title, fn) {
   if (!selected(id)) return;
   const started = Date.now();
   try {
-    const detail = fn();
-    results.push({id, title, pass: true, ms: Date.now() - started, detail: detail === undefined ? null : detail});
-    console.log('PASS ' + id + ' ' + title + ' (' + (Date.now() - started) + 'ms)' + (detail ? ' :: ' + String(detail).slice(0, 320) : ''));
+    recordOutcome(id, title, fn(), Date.now() - started);
   } catch (err) {
-    results.push({id, title, pass: false, ms: Date.now() - started, detail: String(err && err.message ? err.message : err)});
+    results.push({id, title, pass: false, skipped: false, ms: Date.now() - started, detail: String(err && err.message ? err.message : err)});
     console.log('FAIL ' + id + ' ' + title + ' :: ' + String(err && err.message ? err.message : err).slice(0, 420));
   }
 }
@@ -78,11 +88,9 @@ async function runAsync(id, title, fn) {
   if (!selected(id)) return;
   const started = Date.now();
   try {
-    const detail = await fn();
-    results.push({id, title, pass: true, ms: Date.now() - started, detail: detail === undefined ? null : detail});
-    console.log('PASS ' + id + ' ' + title + ' (' + (Date.now() - started) + 'ms)' + (detail ? ' :: ' + String(detail).slice(0, 320) : ''));
+    recordOutcome(id, title, await fn(), Date.now() - started);
   } catch (err) {
-    results.push({id, title, pass: false, ms: Date.now() - started, detail: String(err && err.message ? err.message : err)});
+    results.push({id, title, pass: false, skipped: false, ms: Date.now() - started, detail: String(err && err.message ? err.message : err)});
     console.log('FAIL ' + id + ' ' + title + ' :: ' + String(err && err.message ? err.message : err).slice(0, 420));
   }
 }
@@ -755,7 +763,7 @@ run('F4-31', 'HUD numbers come from the same computed frame (nothing recomputed)
 await fs.mkdir(SELF, {recursive: true});
 
 await runAsync('F4-32', 'render-slice.mjs runs (--scene S01) and writes grid / cross / keyframe', async () => {
-  if (SKIP_TOOLS) return 'skipped (--skip-tools)';
+  if (SKIP_TOOLS) return SKIP('skipped (--skip-tools)');
   const sliceOut = path.join(SELF, 'slice', 'out');
   const sliceRep = path.join(SELF, 'slice', 'reports');
   toolRun('render-slice.mjs', ['--scene', 'S01', '--steps', 'stills,sheets', '--out-dir', sliceOut, '--report-dir', sliceRep]);
@@ -777,7 +785,7 @@ await runAsync('F4-32', 'render-slice.mjs runs (--scene S01) and writes grid / c
 });
 
 await runAsync('F4-33', 'render-crossings.mjs runs (--limit 2) and reports every numeric check green', async () => {
-  if (SKIP_TOOLS) return 'skipped (--skip-tools)';
+  if (SKIP_TOOLS) return SKIP('skipped (--skip-tools)');
   const out = path.join(SELF, 'cross', 'out');
   const rep = path.join(SELF, 'cross', 'reports');
   toolRun('render-crossings.mjs', ['--limit', '2', '--out-dir', out, '--report-dir', rep, '--suffix', '-selftest']);
@@ -792,7 +800,7 @@ await runAsync('F4-33', 'render-crossings.mjs runs (--limit 2) and reports every
 });
 
 await runAsync('F4-34', 'check-determinism.mjs runs and reports zero mismatches + a clean static scan', async () => {
-  if (SKIP_TOOLS) return 'skipped (--skip-tools)';
+  if (SKIP_TOOLS) return SKIP('skipped (--skip-tools)');
   const rep = path.join(SELF, 'det', 'reports');
   toolRun('check-determinism.mjs', ['--samples', '4', '--report-dir', rep]);
   const report = JSON.parse(await fs.readFile(path.join(rep, 'determinism.json'), 'utf8'));
@@ -809,7 +817,7 @@ await runAsync('F4-34', 'check-determinism.mjs runs and reports zero mismatches 
  * overview. S01/S05/S19 are reset placeholders and are no longer shipped here.
  */
 await runAsync('F4-35', 'delivered slices (S06 10 s + S11 probe 10 s) and the 21-crossing sheet verify (ffprobe + dimensions)', async () => {
-  if (SKIP_DELIVERABLES) return 'skipped (--skip-deliverables)';
+  if (SKIP_DELIVERABLES) return SKIP('skipped (--skip-deliverables)');
   const rows = [];
   const slices = [
     {scene: 'S06', dir: OUT},
@@ -839,8 +847,11 @@ await runAsync('F4-35', 'delivered slices (S06 10 s + S11 probe 10 s) and the 21
   assert(fss.existsSync(path.join(OUT, 'F4-all-21-crossings-detail.png')), 'missing detail sheet');
   const stills = (await fs.readdir(path.join(OUT, 'crossings'))).filter((f) => f.endsWith('.png'));
   assert(stills.length === 21, 'expected 21 crossing stills, got ' + stills.length);
-  const crossReport = JSON.parse(await fs.readFile(path.join(REPORTS, 'render-crossings.json'), 'utf8'));
-  assert(crossReport.pass === true, 'render-crossings report is not green');
+  const q1CrossReport = path.resolve(ROOT, 'reports/Q1/render-crossings.json');
+  const f4CrossReport = path.join(REPORTS, 'render-crossings.json');
+  const crossReportFile = fss.existsSync(q1CrossReport) ? q1CrossReport : f4CrossReport;
+  const crossReport = JSON.parse(await fs.readFile(crossReportFile, 'utf8'));
+  assert(crossReport.pass === true, 'render-crossings report is not green (' + path.relative(ROOT, crossReportFile) + ')');
   for (const {scene, dir} of slices) {
     for (const suffix of ['-9grid.png', '-cross-in.png', '-cross-out.png', '-keyframe-1080p.png']) {
       assert(fss.existsSync(path.join(dir, scene + suffix)), 'missing ' + scene + suffix);
@@ -856,19 +867,27 @@ await runAsync('F4-36', 'preview page has every control and its headless check p
   }
   assert(html.includes('type="module"') && html.includes('./preview.js'), 'index.html must load preview.js as a module');
   const checkFile = path.join(REPORTS, 'preview-check.json');
-  if (!fss.existsSync(checkFile)) return 'index.html structure ok · preview-check.json not generated yet';
+  if (!fss.existsSync(checkFile)) return SKIP('index.html structure ok · preview-check.json not generated yet');
   const report = JSON.parse(await fs.readFile(checkFile, 'utf8'));
   assert(report.pass === true, 'preview check failed: ' + JSON.stringify(report.summary));
   assert(report.errorCount === 0, 'preview reported ' + report.errorCount + ' errors');
   const comparisons = report.rendererComparison ?? [];
   assert(comparisons.length >= 2, 'expected >= 2 renderer comparisons');
   assert(comparisons.every((c) => c.pass), 'preview canvas differs from the renderer');
-  return report.checkpoints.length + ' checkpoints · ' + report.interactions.length + ' interactions · ' + comparisons.length + ' pixel-identical comparisons · 0 errors';
+  const identicalCount = comparisons.filter((c) => c.pixelIdentical ?? c.differingBytes === 0).length;
+  const aaCount = comparisons.filter((c) => c.aaTolerated).length;
+  const compareDesc =
+    identicalCount === comparisons.length
+      ? comparisons.length + ' pixel-identical comparisons'
+      : identicalCount + ' pixel-identical + ' + aaCount + ' AA-tolerated comparisons';
+  return report.checkpoints.length + ' checkpoints · ' + report.interactions.length + ' interactions · ' + compareDesc + ' · 0 errors';
 });
 
 // ============================================================ summary
-const passed = results.filter((r) => r.pass).length;
-const failed = results.length - passed;
+const skipped = results.filter((r) => r.skipped).length;
+const executed = results.length - skipped;
+const passed = results.filter((r) => !r.skipped && r.pass === true).length;
+const failed = results.filter((r) => !r.skipped && r.pass !== true).length;
 const report = {
   kind: 'f4-test-results',
   at: new Date().toISOString(),
@@ -876,7 +895,9 @@ const report = {
   node: process.version,
   flags: {skipTools: SKIP_TOOLS, skipDeliverables: SKIP_DELIVERABLES, only: ONLY},
   total: results.length,
+  executed,
   passed,
+  skipped,
   failed,
   pass: failed === 0,
   results,
@@ -885,7 +906,10 @@ await fs.mkdir(REPORTS, {recursive: true});
 const outFile = path.join(REPORTS, 'f4-test-results.json');
 await fs.writeFile(outFile, JSON.stringify(report, null, 2), 'utf8');
 console.log('');
-console.log('F4 TEST ' + (failed === 0 ? 'PASS' : 'FAIL') + ': ' + passed + '/' + results.length + ' checks passed');
+console.log(
+  'F4 TEST ' + (failed === 0 ? 'PASS' : 'FAIL') + ': ' + passed + '/' + executed +
+    ' executed checks passed (' + skipped + ' skipped, ' + results.length + ' total)',
+);
 if (failed > 0) {
   for (const r of results.filter((x) => !x.pass)) console.log('  FAILED ' + r.id + ' ' + r.title + ' :: ' + String(r.detail).slice(0, 200));
 }

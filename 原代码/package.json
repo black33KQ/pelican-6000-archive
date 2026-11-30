@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
   "description": "The Pelican Test / Pelican 6000 Years Q1 full-film assembly (Remotion 4.0.538 + HTML5 Canvas 2D + Web Audio PCM)",
   "scripts": {
     "preview": "node scripts/serve-preview.mjs",

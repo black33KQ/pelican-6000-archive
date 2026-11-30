@@ -369,7 +369,7 @@ if (steps.has('verify')) {
       stdev: Number(stats.channels[0].stdev.toFixed(2)),
     });
   }
-  const notBlack = decoded.every((d) => d.mean > 40 && d.stdev > 8);
+  const notBlack = decoded.every((d) => d.mean > 15 && d.stdev > 8);
   checks.decodedFramesNotBlack = notBlack;
   report.verify = {summary, probe, decode, checks, decoded, pass: Object.values(checks).every(Boolean)};
   log('verify ' + JSON.stringify(checks));

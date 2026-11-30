@@ -1,50 +1,38 @@
-# THIRD_PARTY_NOTICES — F1
+# 第三方组件、运行环境与字体声明（终版全片）
 
-F1 的**画面内容全部由本项目源码程序化生成**，没有使用任何外部图片、视频、音频、纹理或字体文件。
-`assets/` 为空（仅说明文件）。三个测试画框与测试骑手均为原创代码，不是时代美术成品，也不是任何参考影片/仓库的复制。
+本目录（`原代码/`）所交付的终版全片 `Intro + S01–S20 + Outro`（22 个场景模块）以及 `177.000 s` 立体声配乐与音效**全部由本项目源码程序化原创生成**（HTML5 Canvas 2D 与 Web Audio API），未下载、嵌入或复用任何外部图像、纹理、视频、音频采样或受保护商标；`assets/` 目录为空。
 
-## 运行时依赖（只读共享环境，不随项目再分发）
+## 1. 运行时与构建期第三方依赖（未随仓库打包分发）
 
-| 组件 | 版本 | 用途 | 许可/说明 |
+外部复现者请在 `原代码/` 目录下自行通过 `npm ci` 或 `npm install` 安装下列依赖（本仓库不分发 `node_modules` 或预编译二进制；原机制作时采用只读共享依赖目录）：
+
+| 组件 | 版本 | 用途 | 许可 / 说明 |
 |---|---:|---|---|
-| Remotion (`remotion`, `@remotion/*`) | 4.0.538 | 逐帧渲染框架 | Remotion 自有许可（非 MIT）。本项目通过本机预装共享环境使用，不再分发其源码/二进制；商用部署前须由运营方确认 Remotion 公司许可。 |
-| React / React DOM | 19.3.1 | Remotion 组件运行时 | MIT |
-| Sharp | 0.35.5 | 构建脚本合成接触表（不进入成片） | Apache-2.0 |
-| ffmpeg-static | 5.3.0 | 接触表抽帧（工具） | FFmpeg 二进制分发受 GPL/LGPL 约束；仅作为本机工具使用，不随交付再分发。实际二进制版本见共享环境 `environment.json`。 |
-| ffprobe-static | 3.1.0 | 媒体规格核验（工具） | 同上 |
-| Chromium headless shell | 157.0.8080.0 | Remotion 渲染浏览器 | 随共享环境提供，不再分发。 |
+| Remotion (`remotion`, `@remotion/*`) | `4.0.538` | 逐帧渲染调度框架 | **Remotion 自有许可（非 MIT）**，详见 [Remotion License](https://www.remotion.dev/docs/license)；商业部署前须由运营方确认 Remotion 官方许可条款 |
+| React / React DOM | `19.3.1` | Remotion 组合与组件运行时 | MIT License |
+| Sharp | `0.35.5` | 脚本合成接触表、尺寸与亮度校验（不进入成片画面） | Apache-2.0 License |
+| `ffmpeg-static` | `5.3.0` | 音画混流、转码与采样抽帧工具 | 二进制分发受 GPL / LGPL 约束；仅作为本地工具调用，不随本仓库再分发二进制 |
+| `ffprobe-static` | `3.1.0` | 媒体编码与时长/帧数规格核验工具 | 同上 |
+| Chromium headless shell / Chrome | 本地安装或 Remotion 缓存 | 逐帧与预览页无头浏览器运行时 | 本地安装或由 `npx remotion browser ensure` 获取，不随仓库打包分发 |
 
-- 共享环境路径：`D:/TOOL/AI视频/_shared/environments/remotion-4.0.538-win-x64-node24`（只读）。
-- 项目 `node_modules` 是指向该目录的 junction；未执行 npm install/ci/update。
+## 2. 全片字体使用声明（仅按族名调用，不打包字体文件）
 
-## 字体
+全片所有场景与预览页均**仅通过 Canvas / CSS 字体族名调用系统或本机已安装字体**，仓库内未嵌入、打包或再分发任何字体文件：
 
-- F1 诊断 HUD 与测试画框标签使用**系统字体名**（Consolas、Microsoft YaHei、Arial），没有复制或嵌入字体文件。
-- 正式 S01–S20 标题卡必须使用 OFL/可再分发字体，并把字体文件与许可复制进项目；F1 尚未制作正式标题卡。
+1. **开源字体声明族名（SIL Open Font License 1.1）**：
+   - `Noto Serif SC`（含 `Source Han Serif SC` 回退声明）：用于 `Intro`、`Outro` 及 `S01`、`S02`、`S03`、`S04`、`S05`、`S06`、`S07`、`S08`、`S09`、`S10`、`S11`、`S12`、`S13`、`S14`、`S18` 等时代标题、铭文与字幕。
+   - `Noto Sans SC`（含 `Noto Sans CJK SC`、`Source Han Sans SC` 回退声明）：用于 `hud.js`、`Outro`、`S05`、`S06`、`S11`、`S16`、`S18`、`S19`、`S20` 等界面、标签与预览页文本。
+   - `Cascadia Mono`：用于 `hud.js`、`S15`、`S17`、`S18`、`Outro` 及预览页等宽数字与读数。
 
-## 参考与原创性
+2. **操作系统自带系统字体回退栈（Windows / macOS，仅本机渲染调用，不打包再分发）**：
+   - **中文系统字体**：`SimSun` / `宋体`、`NSimSun`、`SimHei`、`Heiti SC`、`Microsoft YaHei`、`KaiTi` / `STKaiti` / `Kaiti SC`、`LiSu` / `STLiti` / `隶书`、`STXingkai` / `华文行楷`、`STSong` / `Songti SC`、`PingFang SC`。
+   - **西文与等宽系统字体**：`Georgia`、`Times New Roman`、`Cambria`、`Consolas`、`Courier New`、`OCR A Extended`、`Tahoma`、`Segoe UI`、`Segoe UI Black`、`Arial`、`Arial Black`、`Helvetica Neue`、`Helvetica`。
+   - **通用回退族**：`serif`、`sans-serif`、`monospace`、`system-ui`、`ui-monospace`。
 
-- 仅阅读需求文档与 Remotion 官方技能文档；未使用参考仓库 `meme67-art-history` 的影片、封面、渲染帧、音频、美术简报、构图或笑点，也未复制其代码。
-- 未使用 p5.js / p5.brush；F1 采用 Remotion 4.0.538 + Canvas 2D（见 `brief/CONTRACT.md` §9）。
-- 所有几何、颜色、纹理、动效、文字内容由 F1 源码生成；固定种子 PRNG 见 `src/kit/prng.js`。
+> 注：同一操作系统与同一字体配置下，确定性像素哈希可逐字节复现；若跨操作系统或缺少对应字体，浏览器将按上述族名顺延回退，可能导致轻微字形栅格化差异。具体字体准备建议见 [`FINAL_DELIVERY.md`](FINAL_DELIVERY.md)。
 
-## F3 追加说明（2026-11-17）
+## 3. 原创性与参考边界说明
 
-- F3 的 18 s 三画幅样片**没有新增任何第三方依赖、素材或字体**：仍使用上表同一套只读共享环境（Remotion 4.0.538 / React 19.3.1 / sharp 0.35.5 / ffmpeg-static / ffprobe-static / Chromium headless），未执行 npm install / ci / update。
-- 画面内容全部由 `src/world/f3/**` + F1 舞台 + F2 木偶程序化生成；三种画法读取同一份 `PelicanPose` 实时绘制，不是任何参考作品的复制或描摹。
-- 字体仅使用系统字体名（Consolas / Microsoft YaHei / Arial），不随项目分发；正式 S01–S20 标题卡仍须使用 OFL 字体并登记。
-- 接触表与缝隙图的合成使用 sharp（构建期工具，不进入成片）。
-
-## F5 追加说明（2026-11-25）
-
-- F5 水墨工具包本轮适配 `1500×1000` 宽幅，**未新增第三方依赖、图片、纹理或字体文件**；仍使用上表同一套只读共享环境。
-- 水墨纸底、五种画法、宽幅装裱与 2×3 样张布局全部由 `src/kit/ink/**` 程序化 Canvas 2D 生成，使用固定字符串种子 PRNG。
-- 字体为 canvas 系统回退链 `"Noto Sans SC" → "Microsoft YaHei" → "PingFang SC" → sans-serif`，未嵌入或再分发字体文件；正式版块若锁定字形须自带 OFL 字体并在此登记。
-
-## Q1 全片总装追加说明（2026-11-28）
-
-- **画面与音频全原创程序化合成**：全片 `Intro + S01–S20 + Outro` 22 段画面及 `177.000 s` 立体声配乐/音效全部由本项目源码纯程序生成（Canvas 2D 与 Web Audio API），未下载或嵌入任何外部图像、纹理、视频或音频采样；未出现任何真实媒体/品牌/软件商标。
-- **渲染与运行环境**：沿用上表只读共享环境（Remotion 4.0.538 / React 19.3.1 / sharp 0.35.5 / ffmpeg-static / ffprobe-static / Chromium headless shell 157.0.8080.0），`node_modules` 为只读 Junction，未执行 `npm install / ci / update`，不随项目打包或再分发。
-- **全片字体登记（仅通过 Canvas 字体族名调用本机已安装字体，未复制、打包或随项目再分发字体文件）**：
-  - **Noto Serif SC / Noto Sans SC**（SIL Open Font License 1.1，本机 `C:/Windows/Fonts/NotoSerifSC-VF.ttf`、`NotoSansSC-VF.ttf`）：用于 Intro、Outro、S02、S07、S08、S10、S12、S13、S14、S16、S18、S20 等时代铭文、标题与字幕（含 `Source Han Serif SC` / `Source Han Sans SC` / `Noto Sans CJK SC` 回退声明）。
-  - **Windows / macOS 本机系统字体栈**（仅本机渲染用，不打包再分发）：`SimSun` / `宋体`、`SimHei` / `Microsoft YaHei`、`KaiTi` / `STKaiti`、`STXingkai` / `华文行楷`、`STSong`、`Songti SC`、`OCR A Extended`、`Consolas`、`Cascadia Mono`、`Courier New`（各场另有记录详情于对应 `FINAL_DELIVERY.md`）。
+- **参考与独立实现**：创意灵感源于开源项目 `The-Pelican-Test`，工程组织思路借鉴 `meme67-art-history` 的“共用工具包 + 节拍模块 + 纯函数 `renderAt(t)` + 接触表自检”理念（详见 [`../鸣谢/README.md`](../鸣谢/README.md)）；未使用参考仓库的影片、封面、渲染帧、音频、美术简报、构图或源代码，亦未使用 `p5.js` / `p5.brush`。
+- **程序化生成与随机性**：所有几何、纹理、动效、音频均由 `src/` 源码纯函数生成；所有伪随机纹理均采用 `src/kit/prng.js` 内的固定种子 `mulberry32` + FNV-1a 哈希实现。
+- **阶段与文档对应**：各场完整设计说明见 [`brief/scenes/`](brief/scenes/Intro-design.md)，全片总装交付与复现步骤见 [`FINAL_DELIVERY.md`](FINAL_DELIVERY.md)（早期 `F1/F3/F5` 底座里程碑契约已归档于 `brief/CONTRACT*.md`，并已被本终版全片取代）。

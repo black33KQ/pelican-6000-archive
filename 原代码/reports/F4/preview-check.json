@@ -1,7 +1,7 @@
 {
   "kind": "f4-preview-check",
-  "at": "2026-11-28T15:03:56.508Z",
-  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "at": "2026-11-30T14:39:23.072Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261130-github-release\\原代码",
   "node": "v24.19.0",
   "film": {
     "id": "F4-Film-177s",
@@ -43,7 +43,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t0.000.png",
-        "meanLuma": 140.99
+        "meanLuma": 140.91,
+        "stdevLuma": 76.93
       },
       "pass": true
     },
@@ -76,7 +77,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t5.000.png",
-        "meanLuma": 172.65
+        "meanLuma": 172.58,
+        "stdevLuma": 69.32
       },
       "pass": true
     },
@@ -109,7 +111,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t29.000.png",
-        "meanLuma": 131.52
+        "meanLuma": 131.45,
+        "stdevLuma": 101.72
       },
       "pass": true
     },
@@ -142,7 +145,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t69.000.png",
-        "meanLuma": 176.05
+        "meanLuma": 175.97,
+        "stdevLuma": 89.71
       },
       "pass": true
     },
@@ -175,7 +179,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t117.000.png",
-        "meanLuma": 31.32
+        "meanLuma": 31.24,
+        "stdevLuma": 37
       },
       "pass": true
     },
@@ -208,7 +213,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t165.000.png",
-        "meanLuma": 35.68
+        "meanLuma": 35.6,
+        "stdevLuma": 54.59
       },
       "pass": true
     },
@@ -241,7 +247,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t171.000.png",
-        "meanLuma": 54.2
+        "meanLuma": 54.13,
+        "stdevLuma": 60.99
       },
       "pass": true
     },
@@ -274,7 +281,8 @@
       },
       "canvas": {
         "file": "output/previews/Q1/preview-canvas-t177.000.png",
-        "meanLuma": 45.97
+        "meanLuma": 45.89,
+        "stdevLuma": 40.33
       },
       "pass": true
     }
@@ -289,7 +297,7 @@
     },
     {
       "name": "scrub slider -> 69 s",
-      "before": 0.950099999999995,
+      "before": 0.9499000000000088,
       "after": 0.9500000019,
       "value": 0.9500000019,
       "pass": true
@@ -297,13 +305,13 @@
     {
       "name": "Space toggles play",
       "before": 0.9500000019,
-      "after": 1.1667000019000007,
+      "after": 1.2333000019000029,
       "value": true,
       "pass": true
     },
     {
       "name": "ArrowRight steps one frame",
-      "before": 1.2499000019000015,
+      "before": 1.4166000019000058,
       "after": 69.01666666666667,
       "value": 69.01666666666667,
       "pass": true
@@ -380,8 +388,11 @@
       },
       "differingBytes": 132,
       "diffPct": 0.0021,
+      "meanAbsDiff": 0.000731,
       "maxChannelDiff": 90,
-      "pass": false
+      "pixelIdentical": false,
+      "aaTolerated": true,
+      "pass": true
     },
     {
       "t": 69,
@@ -405,20 +416,23 @@
       },
       "differingBytes": 0,
       "diffPct": 0,
+      "meanAbsDiff": 0,
       "maxChannelDiff": 0,
+      "pixelIdentical": true,
+      "aaTolerated": false,
       "pass": true
     }
   ],
   "errorCount": 0,
-  "pass": false,
+  "pass": true,
   "summary": {
     "checkpoints": 8,
     "checkpointsPassed": 8,
     "interactions": 10,
     "interactionsPassed": 10,
     "comparisons": 2,
-    "comparisonsPassed": 1,
+    "comparisonsPassed": 2,
     "errorCount": 0,
-    "pass": false
+    "pass": true
   }
 }

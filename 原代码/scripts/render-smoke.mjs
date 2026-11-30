@@ -7,6 +7,7 @@ import {execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
 import {bundle} from '@remotion/bundler';
 import {renderMedia} from '@remotion/renderer';
+import {resolveRemotionBrowser} from './lib/remotion.mjs';
 
 const require = createRequire(import.meta.url);
 const cwd = process.cwd();
@@ -51,7 +52,7 @@ await renderMedia({
   outputLocation: output,
   concurrency: 1,
   logLevel: 'warn',
-  browserExecutable: null,
+  ...resolveRemotionBrowser(),
   chromiumOptions: {},
   envVariables: {TMP: localTmp, TEMP: localTmp, TMPDIR: localTmp},
   overwrite: true,
@@ -83,7 +84,7 @@ const report = {
   checks,
   node: process.version,
   remotion: '4.0.538',
-  sharedEnvironment: 'D:/TOOL/AI视频/_shared/environments/remotion-4.0.538-win-x64-node24',
+  sharedEnvironment: process.env.REMOTION_SHARED_ENV || 'local node_modules',
   entry: path.relative(cwd, entry).replaceAll('\\\\', '/'),
   serveUrl: path.relative(cwd, serveUrl).replaceAll('\\\\', '/'),
   output: path.relative(cwd, output).replaceAll('\\\\', '/'),

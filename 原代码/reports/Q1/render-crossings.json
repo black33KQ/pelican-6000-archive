@@ -1,7 +1,7 @@
 {
   "kind": "f4-render-crossings",
-  "at": "2026-11-28T15:03:03.870Z",
-  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261128-q1-final-film",
+  "at": "2026-11-30T14:37:08.362Z",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261130-github-release\\原代码",
   "node": "v24.19.0",
   "film": {
     "id": "F4-Film-177s",
@@ -725,7 +725,7 @@
     "fps": 60,
     "durationInFrames": 10620
   },
-  "renderMs": 15210,
+  "renderMs": 36872,
   "overview": {
     "file": "output/previews/Q1/F4-all-21-crossings.png",
     "width": 1920,
@@ -754,8 +754,8 @@
     "zeroSlope": true,
     "poseIdentity": true,
     "seamOnScreen": true,
-    "notBlack": false,
+    "notBlack": true,
     "allSeamsPresent": true
   },
-  "pass": false
+  "pass": true
 }

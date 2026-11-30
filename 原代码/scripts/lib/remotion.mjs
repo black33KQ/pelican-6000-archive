@@ -4,6 +4,7 @@
 // All disposable bytes (bundle cache, frame dumps) stay under .tmp.
 import path from 'node:path';
 import fs from 'node:fs/promises';
+import fss from 'node:fs';
 import crypto from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import {createRequire} from 'node:module';
@@ -18,6 +19,21 @@ export const REMOTION_VERSION = '4.0.538';
 export const SHARED_ENV = process.env.REMOTION_SHARED_ENV || '';
 
 export const sha256 = (buf) => crypto.createHash('sha256').update(buf).digest('hex');
+
+/**
+ * Resolve optional F4_CHROME override for Remotion.
+ * Returns {} when unset so Remotion uses its cached browser; throws if F4_CHROME
+ * is set to a non-existent path; picks chromeMode to match headless-shell vs full Chrome.
+ */
+export function resolveRemotionBrowser() {
+  const p = process.env.F4_CHROME?.trim();
+  if (!p) return {};
+  if (!fss.existsSync(p)) {
+    throw new Error('F4_CHROME points to a missing browser executable: ' + p);
+  }
+  const chromeMode = /headless-shell/i.test(path.basename(p)) ? 'headless-shell' : 'chrome-for-testing';
+  return {browserExecutable: p, chromeMode};
+}
 
 /** Keep every temporary byte under the project's .tmp. */
 export function useProjectTmp(root) {
@@ -42,7 +58,7 @@ export async function bundleFilm({root, outDir, log = () => {}}) {
 
 /** selectComposition with props (F1 contract: props must be resolved first). */
 export async function selectFilm({serveUrl, id, inputProps = {}}) {
-  return selectComposition({serveUrl, id, inputProps});
+  return selectComposition({serveUrl, id, inputProps, ...resolveRemotionBrowser()});
 }
 
 /**
@@ -73,6 +89,7 @@ export async function renderFrameBuffers({
     muted: true,
     logLevel,
     envVariables: env,
+    ...resolveRemotionBrowser(),
     onStart: () => {},
     onFrameUpdate: () => {},
     onFrameBuffer: async (buffer, frame) => {
@@ -112,6 +129,7 @@ export async function renderVideo({
     logLevel: 'warn',
     envVariables: env,
     timeoutInMilliseconds,
+    ...resolveRemotionBrowser(),
     onProgress,
   });
   return output;

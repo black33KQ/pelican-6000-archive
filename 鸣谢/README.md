@@ -29,3 +29,11 @@
 - **FFmpeg / ffprobe**（GPL / LGPL，仅通过本机命令行/npm 安装后作为工具调用，不随仓库源码再分发二进制）
 - **Chromium headless shell**：作为浏览器无头渲染运行时，本地安装后使用，不随仓库打包分发。
 - **Remotion 4.0.538**：采用 Remotion 专有许可（非 MIT，详见 [Remotion License](https://www.remotion.dev/docs/license)），作为本仓库 `原代码/` 实作工程的逐帧渲染调度框架（未随仓库打包 `node_modules`）。
+
+## 5. 本仓库自身的开源与复用许可
+
+详见仓库根目录 [`../LICENSE`](../LICENSE) 与 [`../原代码/THIRD_PARTY_NOTICES.md`](../原代码/THIRD_PARTY_NOTICES.md)：
+
+- **原创源码、脚本、提示词与文档**：采用 **MIT License**（`Copyright (c) 2026 black33KQ`）。
+- **成片、废片视频、渲染拼图与音频母带**：采用 **CC BY-NC 4.0**（署名-非商业性使用，需注明原作者及本页列出的上游创意出处）。
+- **第三方依赖与系统字体**：不随仓库打包分发，各自遵循原项目或操作系统许可协议。

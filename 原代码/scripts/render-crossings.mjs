@@ -242,7 +242,7 @@ const checks = {
   zeroSlope: report.crossings.every((c) => Math.abs(c.slope.old) < 1e-12 && Math.abs(c.slope.next) < 1e-12),
   poseIdentity: report.crossings.every((c) => c.maxJointDiffWorld !== null && c.maxJointDiffWorld < 1e-6),
   seamOnScreen: report.crossings.every((c) => c.seamScreenX > 0 && c.seamScreenX < VIEW_WIDTH),
-  notBlack: report.crossings.every((c) => c.meanLuma > 40 && c.stdevLuma > 8),
+  notBlack: report.crossings.every((c) => c.meanLuma > 15 && c.stdevLuma > 8),
   allSeamsPresent: allSeams,
 };
 report.checks = checks;

@@ -55,7 +55,7 @@ function drawTopBar(g, hud) {
   g.fillRect(0, HUD.topHeight - 1, VIEW_WIDTH, 1);
   g.restore();
 
-  text(g, 'PELICAN 6000 · 177 s 占位骨架 / PLACEHOLDER SKELETON · F4', 20, 20, {
+  text(g, 'PELICAN 6000 · 177 s · FULL FILM', 20, 20, {
     font: '600 14px ' + HUD.mono,
     fill: HUD.text,
     alpha: 0.92,

@@ -4,7 +4,7 @@
 // draws without a single console error, to drive the UI (play / pause / scrub /
 // layer toggles / crossing jumps) and to capture screenshots.
 //
-// Node 24 ships a global WebSocket, so the whole client is ~150 lines of JSON-RPC.
+// Node 22+ ships a global WebSocket, so the whole client is ~150 lines of JSON-RPC.
 import {spawn} from 'node:child_process';
 import fsp from 'node:fs/promises';
 import fs from 'node:fs';
@@ -50,6 +50,8 @@ export async function launchChrome({executablePath, userDataDir, extraArgs = [],
     '--disable-background-networking',
     '--mute-audio',
     '--hide-scrollbars',
+    '--font-render-hinting=none',
+    '--force-color-profile=srgb',
     '--force-device-scale-factor=1',
     '--window-size=' + windowSize,
     '--remote-debugging-port=0',
@@ -102,6 +104,11 @@ export async function openPage({port, url = 'about:blank', timeoutMs = 20000}) {
 
 /** JSON-RPC over the target websocket. */
 export async function connect(wsUrl, {timeoutMs = 20000} = {}) {
+  if (typeof WebSocket !== 'function') {
+    throw new Error(
+      'Global WebSocket requires Node 22+ (or Node 20 with --experimental-websocket); current Node is ' + process.version,
+    );
+  }
   const socket = new WebSocket(wsUrl);
   await new Promise((resolve, reject) => {
     const timer = setTimeout(() => reject(new Error('websocket open timeout')), timeoutMs);

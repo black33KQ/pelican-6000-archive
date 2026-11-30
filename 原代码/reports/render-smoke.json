@@ -1,0 +1,40 @@
+{
+  "at": "2026-11-30T14:44:33.505Z",
+  "kind": "f1-real-render-smoke",
+  "cwd": "D:\\TOOL\\AI视频\\projects\\鹈鹕骑车6K年\\20261130-github-release\\原代码",
+  "passed": true,
+  "checks": {
+    "width": true,
+    "height": true,
+    "fps": true,
+    "frames": true,
+    "pixelFormat": true,
+    "duration": true
+  },
+  "node": "v24.19.0",
+  "remotion": "4.0.538",
+  "sharedEnvironment": "local node_modules",
+  "entry": ".tmp\\render-smoke\\entry.tsx",
+  "serveUrl": ".tmp\\render-smoke\\bundle",
+  "output": ".tmp\\render-smoke\\f1-render-smoke.mp4",
+  "bundleMs": 29591,
+  "renderMs": 4166,
+  "ffprobe": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 320,
+        "height": 180,
+        "pix_fmt": "yuv420p",
+        "r_frame_rate": "30/1",
+        "nb_read_frames": "30"
+      }
+    ],
+    "format": {
+      "duration": "1.000000",
+      "size": "30981"
+    }
+  },
+  "note": "Real bundle + Chromium + H.264 encode + ffprobe in the F1 cwd. Disposable media lives in .tmp."
+}

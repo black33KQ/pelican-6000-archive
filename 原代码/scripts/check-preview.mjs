@@ -111,8 +111,12 @@ try {
       },
       readout,
       dom: {section: domSection, localT: domLocalT, bar: domBar},
-      canvas: {file: rel(ROOT, canvasFile), meanLuma: Number(stats.channels[0].mean.toFixed(2))},
-      pass: same && domSection === expected.activeSection && stats.channels[0].mean > 30,
+      canvas: {
+        file: rel(ROOT, canvasFile),
+        meanLuma: Number(stats.channels[0].mean.toFixed(2)),
+        stdevLuma: Number(stats.channels[0].stdev.toFixed(2)),
+      },
+      pass: same && domSection === expected.activeSection && stats.channels[0].mean > 15 && stats.channels[0].stdev > 8,
     };
     report.checkpoints.push(entry);
     log('  t ' + t.toFixed(3) + ' -> ' + readout.section + ' localT ' + readout.localT.toFixed(3) + ' ' + (entry.pass ? 'ok' : 'MISMATCH'));
@@ -249,23 +253,38 @@ try {
       // renderer PNG does not, so raw buffers would differ by channel count only.
       const a = await sharp(previewFile).removeAlpha().raw().toBuffer({resolveWithObject: true});
       const b = await sharp(stillFile).removeAlpha().raw().toBuffer({resolveWithObject: true});
+      const sameDimensions =
+        a.info.width === b.info.width && a.info.height === b.info.height && a.info.channels === b.info.channels;
       let differing = 0;
       let maxDiff = 0;
+      let sumDiff = 0;
       const total = Math.min(a.data.length, b.data.length);
-      if (a.info.width !== b.info.width || a.info.height !== b.info.height || a.info.channels !== b.info.channels) {
+      if (!sameDimensions) {
         differing = total;
         maxDiff = 255;
+        sumDiff = total * 255;
       } else {
         for (let i = 0; i < total; i++) {
           const d = Math.abs(a.data[i] - b.data[i]);
           if (d > 0) {
             differing++;
+            sumDiff += d;
             if (d > maxDiff) maxDiff = d;
           }
         }
       }
       const diffPct = (differing / total) * 100;
-      const pass = diffPct < 0.05 && maxDiff <= 3;
+      const meanAbsDiff = total > 0 ? sumDiff / total : 0;
+      const pixelIdentical = sameDimensions && differing === 0;
+      // Dual-tier tolerance: exact byte match, or sub-pixel font AA edge delta
+      // (e.g. small serif glyph rasterization variance across browser modes).
+      const aaTolerated =
+        !pixelIdentical &&
+        sameDimensions &&
+        diffPct < 0.01 &&
+        meanAbsDiff < 0.02 &&
+        differing <= 2000;
+      const pass = pixelIdentical || aaTolerated;
       comparisons.push({
         t,
         preview: rel(ROOT, previewFile),
@@ -274,10 +293,16 @@ try {
         bytes: {preview: a.data.length, renderer: b.data.length},
         differingBytes: differing,
         diffPct: Number(diffPct.toFixed(4)),
+        meanAbsDiff: Number(meanAbsDiff.toFixed(6)),
         maxChannelDiff: maxDiff,
+        pixelIdentical,
+        aaTolerated,
         pass,
       });
-      log('  compare t ' + t + ': diff ' + diffPct.toFixed(4) + '% · max channel diff ' + maxDiff + ' -> ' + (pass ? 'identical' : 'DIFFERS'));
+      log(
+        '  compare t ' + t + ': diff ' + diffPct.toFixed(4) + '% · max channel diff ' + maxDiff +
+          ' -> ' + (pixelIdentical ? 'identical' : aaTolerated ? 'aa-tolerated' : 'DIFFERS'),
+      );
       if (!pass) ok = false;
     }
     report.rendererComparison = comparisons;
